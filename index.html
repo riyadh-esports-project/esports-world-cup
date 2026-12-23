@@ -4,263 +4,245 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Esports World Cup Riyadh</title>
-<meta name="description" content="A student website about the Esports World Cup, set like a printed event programme in trophy gold, white and green with wide bold type and real photos, with a 3D golden trophy in front of Riyadh at night. It opens in deep green with light beams. It has a big 3D arena game, Road to the Cup, with stages, bosses and upgrades. Visitors also see the 2027 games and news, who won in 2026 and 2025, ticket prices, the schedule, rules and tips, and can open a video. A slide show with 16 slides and speaker notes opens from the menu. It is not the official website.">
+<meta name="description" content="A student website about the Esports World Cup, styled like a night-time esports broadcast in deep green and trophy gold with wide bold type, event photos and 3D game characters. It has a 3D arena game, Road to the Cup, with stages, bosses and upgrades, and a slide show with 16 slides and speaker notes. Visitors also see the 2027 games and news, who won in 2026 and 2025, videos, ticket prices, the schedule, rules and tips. It is not the official website.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap">
 <link rel="stylesheet" href="game/game.css">
 <style>
-:root{color-scheme:only light;--ink:#15130e;--gold:#cda54b;--green:#0a5a3a;--line:#d9d6ce;--soft:#5b574d;--pad:max(16px,min(5vw,calc((100vw - 1240px)/2)))}
+:root{color-scheme:only dark;--ink:#0b1510;--night:#052018;--deep:#0a3324;--green:#0c6242;--gold:#dcb04f;--soft:#b9cdc2;--line:#ffffff2e;--pad:max(18px,min(5vw,calc((100vw - 1320px)/2)));
+--or:#e08a1e;--gr:#2f9e5b;--bl:#1f8fb3;--pk:#d63c86;--em:#5fbf8f;--rd:#c42f45;--nv:#2b54b8;--mg:#8c2458}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:64px}
-body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:62px}
+body{margin:0;background:var(--night);color:#fff;font:400 18px/1.5 Archivo,Arial,sans-serif;overflow-x:clip}
 h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}
-ul,ol{list-style:none}
-img{display:block;width:100%;object-fit:cover}
+ul,ol{list-style:none}img{display:block;object-fit:cover}
 a{color:inherit;text-underline-offset:4px}
-h1,h2{font-weight:800;font-stretch:125%;line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
-h2{font-size:clamp(30px,4.2vw,50px)}
-h3{font-size:21px;font-weight:700;line-height:1.25}
-section{padding:clamp(56px,7.5vw,104px) var(--pad)}
-.lead{max-width:56ch;margin-top:14px;color:var(--soft)}
-:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+h1,h2,h3{font-stretch:125%;font-weight:900;line-height:1;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(36px,5.6vw,78px);line-height:.95}h3{font-size:clamp(20px,1.8vw,26px);font-weight:800;line-height:1.1}
+section{padding:clamp(56px,7vw,104px) var(--pad)}
+.lead{max-width:52ch;margin-top:16px;color:var(--soft);font-size:clamp(18px,1.5vw,21px);line-height:1.4}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.btn{border-radius:99px;background:var(--gold);color:var(--ink);text-decoration:none;padding:16px 28px;font-weight:700;display:inline-block;transition:background .15s,color .15s,transform .15s}.btn:hover{background:#fff}
+.btn.line{background:#ffffff24;color:#fff}.btn.line:hover{background:#fff;color:var(--ink)}
+.or{--c:var(--or)}.gr{--c:var(--gr)}.bl{--c:var(--bl)}.pk{--c:var(--pk)}.em{--c:var(--em)}.rd{--c:var(--rd)}.nv{--c:var(--nv)}.mg{--c:var(--mg)}
 
-nav{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:28px;background:#fff;border-bottom:1px solid var(--line);padding:0 var(--pad)}
-nav b{font-stretch:125%;font-weight:800;flex:none}
-nav b a{text-decoration:none;display:block;padding:13px 0}
-nav div{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
-nav div a{flex:none;font-size:15px;font-weight:500;text-decoration:none;padding:16px 0 13px;border-bottom:3px solid transparent}
-nav div a:hover,nav div a[aria-current]{border-color:var(--green)}
+nav{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:24px;background:var(--night);padding:7px var(--pad)}
+nav b{font-stretch:125%;font-weight:900;flex:none}nav b a{text-decoration:none;display:block;padding:10px 0}
+#links{display:flex;gap:24px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+#links a{flex:none;font-size:16px;font-weight:600;text-decoration:none;padding:11px 0 8px;border-bottom:3px solid #0000}#links a:hover,#links a[aria-current]{border-color:var(--gold)}
+nav .btn{flex:none;padding:10px 22px}
 
 /* opening */
-header{position:relative;overflow:hidden;background:#062a1d;color:#fff;min-height:min(800px,calc(100vh - 54px));padding:clamp(30px,4.4vw,64px) var(--pad) clamp(28px,3vw,44px);display:flex;flex-direction:column}
-.city{position:absolute;inset:auto 0 0;height:62%;object-position:50% 45%;opacity:.8;-webkit-mask-image:linear-gradient(#0000,#000 55%);mask-image:linear-gradient(#0000,#000 55%)}
-header::after{content:"";position:absolute;inset:0;background:radial-gradient(90% 100% at 82% 38%,#1fa36a66,#0000 60%),linear-gradient(90deg,#052318e6 10%,#05231800 62%)}
+header{position:relative;overflow:hidden;background:#062a1d;min-height:min(860px,calc(100vh - 58px));padding:clamp(30px,4.4vw,64px) var(--pad) clamp(28px,3vw,48px);display:flex;flex-direction:column}
+.city{position:absolute;inset:auto 0 0;width:100%;height:66%;object-position:50% 45%;opacity:.85;-webkit-mask-image:linear-gradient(#0000,#000 55%);mask-image:linear-gradient(#0000,#000 55%)}
+header::after{content:"";position:absolute;inset:0;background:radial-gradient(90% 100% at 82% 38%,#1fa36a66,#0000 60%),linear-gradient(90deg,#052318e6 10%,#05231800 62%),linear-gradient(#0000 80%,var(--night))}
 .beams i{position:absolute;z-index:1;top:-12%;left:78%;width:190px;height:120%;margin-left:-95px;background:linear-gradient(#fff2c833,#fff2c800 82%);clip-path:polygon(44% 0,56% 0,100% 100%,0 100%);transform-origin:50% 0;rotate:21deg}
 .beams i+i{rotate:-19deg}.beams i+i+i{rotate:0deg;width:330px;margin-left:-165px;opacity:.8}
 h1,.intro{position:relative;z-index:3}
-h1{font-size:min(11.6vw,164px);font-weight:900;line-height:.84;letter-spacing:-.045em;margin-left:-.04em}
+h1{font-size:min(11.4vw,172px);line-height:.84;letter-spacing:-.045em;margin-left:-.04em}
 h1 span{display:block;overflow:hidden;padding-bottom:.17em;margin-bottom:-.13em}
-h1 i{display:block;font-style:normal;animation:up .8s cubic-bezier(.2,.8,.2,1) backwards}
-h1 span+span i{animation-delay:.1s}
+h1 i{display:block;font-style:normal;animation:up .8s cubic-bezier(.2,.8,.2,1) backwards}h1 span+span i{animation-delay:.1s}
 @keyframes up{from{transform:translateY(105%)}}
-.intro{max-width:560px;flex:1;display:flex;flex-direction:column;align-items:start;margin-top:22px}
-.intro p{font-size:clamp(18px,1.8vw,23px);line-height:1.35;max-width:27ch}
-.intro .date{max-width:none;margin-top:auto;padding-top:36px;font-size:17px}
-.date b{display:block;font-size:clamp(23px,2.6vw,34px);font-weight:800;font-stretch:115%;line-height:1.2}
-header .btn{background:var(--gold);color:var(--ink)}header .btn:hover{background:#fff}
-header .btn.line{background:#ffffff1f;color:#fff}header .btn.line:hover{background:#fff;color:var(--ink)}
-.cup{position:absolute;z-index:2;height:min(97%,770px);aspect-ratio:924/1351;right:max(-1vw,calc((100vw - 1400px)/2));bottom:-34px;animation:rise 1.2s .1s cubic-bezier(.2,.8,.2,1) backwards}
-.cup img{height:100%}
-.cup::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,#fff0 42%,#fff9 50%,#fff0 58%) 160% 0/260% 100% no-repeat;-webkit-mask:url(img/cup.webp) 0 0/100% 100%;mask:url(img/cup.webp) 0 0/100% 100%;mix-blend-mode:soft-light;animation:sheen 2.2s 1.2s ease-in-out backwards}
-.cup:hover::after{animation:sheen2 1.8s ease-in-out}
-@keyframes sheen{from{background-position:160% 0}to{background-position:-60% 0}}@keyframes sheen2{from{background-position:160% 0}to{background-position:-60% 0}}
+.intro{max-width:600px;flex:1;display:flex;flex-direction:column;align-items:start;margin-top:22px}
+.intro p{font-size:clamp(19px,1.9vw,26px);line-height:1.3;max-width:27ch;font-weight:500}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.intro .date{max-width:none;margin-top:auto;padding-top:36px;font-size:18px}.date b{display:block;font-size:clamp(25px,3vw,42px);font-weight:900;font-stretch:120%;line-height:1.15}
+.cup{position:absolute;z-index:2;height:min(97%,820px);aspect-ratio:924/1351;right:max(-1vw,calc((100vw - 1440px)/2));bottom:-34px;animation:rise 1.2s .1s cubic-bezier(.2,.8,.2,1) backwards}.cup img{width:100%;height:100%}
 @keyframes rise{from{transform:translateY(45%);opacity:0}}
-/* photos move a little as you scroll */
-.zoom{overflow:hidden;border-radius:20px}.zoom figcaption{border-radius:0}
-#falcons img,.vids span,.res img{border-radius:20px}
-@supports(animation-timeline:view()){.zoom img{animation:zoom linear both;animation-timeline:view()}@keyframes zoom{from{transform:scale(1.18)}to{transform:none}}}
 
 /* our game */
-#play{padding:0;background:#04140d;color:#fff;position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);min-height:680px}
-#play>img{grid-column:1/-1;grid-row:1;position:absolute;inset:0 0 0 24%;width:76%;height:100%;object-position:50% 40%}#play::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#04140d 25%,#04140dc0 40%,#04140d00 60%)}#play>div{z-index:2}
-#play>div{grid-column:1;grid-row:1;padding:clamp(48px,6vw,88px) 40px clamp(48px,6vw,88px) var(--pad);display:flex;flex-direction:column;align-items:start;justify-content:center}
-#play h2{font-size:clamp(38px,5.6vw,72px);font-weight:900;line-height:.94}
-#play .lead{color:#fff;font-size:20px}
-#play .btn{border:0;font:800 clamp(22px,2.2vw,28px)/1 Archivo,Arial,sans-serif;font-stretch:112%;background:var(--gold);color:var(--ink);padding:24px 44px;margin:30px 0 34px;cursor:pointer;transition:background .15s,transform .15s}
-#play .btn:hover{background:#fff;transform:translateY(-3px)}
-#play :focus-visible{outline-color:#fff}
-#play dl{display:flex;flex-wrap:wrap;gap:14px 34px}
-#play dl div{display:flex;flex-direction:column-reverse}
-#play dd{font-size:36px;font-weight:800;font-stretch:112%;line-height:1.1}
-.small{font-size:15px;margin-top:22px;max-width:44ch}
+#play{position:relative;padding-block:0;min-height:min(820px,92vh);display:flex;align-items:center;background:var(--night)}
+#play>img{position:absolute;inset:0 0 0 auto;width:80%;height:100%;object-position:50% 40%;-webkit-mask-image:linear-gradient(90deg,#0000,#000 45%);mask-image:linear-gradient(90deg,#0000,#000 45%)}
+#play>div{position:relative;max-width:560px;padding:72px 0}
+#play h2{font-size:clamp(48px,7.4vw,112px);line-height:.88}#play .lead{color:#fff}
+#play .btn{border:0;font:800 clamp(22px,2vw,28px)/1 Archivo,Arial,sans-serif;font-stretch:112%;padding:26px 48px;margin:30px 0 36px;cursor:pointer}#play .btn:hover{transform:translateY(-3px)}
+#play dl{display:flex;flex-wrap:wrap;gap:14px 34px}#play dl div,#nums div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+#play dd{font-size:42px;font-weight:900;font-stretch:115%;line-height:1}
+.small{font-size:16px;margin-top:22px;max-width:44ch;color:var(--soft)}
 
-.go{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:28px;font-weight:600}
-.btn{border-radius:14px;transition:background .15s,color .15s,transform .15s;background:var(--ink);color:#fff;text-decoration:none;padding:15px 24px;font-weight:600;display:inline-block}
-.btn:hover{background:var(--green)}
-.go a:not(.btn){padding:10px 0}
+/* character tiles */
+.kinds{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:14px;margin-top:40px}
+.kinds li{position:relative;overflow:hidden;border-radius:26px;height:clamp(460px,44vw,620px);padding:26px 24px;background:radial-gradient(90% 60% at 50% 72%,color-mix(in srgb,var(--c),#fff 28%),var(--c))}
+.kinds div{position:relative;z-index:1}.kinds h3{font-size:clamp(23px,2.2vw,32px)}.kinds p{font-weight:600;margin-top:10px;line-height:1.35;font-size:19px}
+.kinds img{position:absolute;left:50%;bottom:-34%;height:104%;width:auto;translate:-50% 0;transition:transform .35s cubic-bezier(.2,.8,.2,1);transform-origin:50% 100%}.kinds li:hover img{transform:scale(1.05)}
+.kinds li:first-child img{bottom:-40%}
+.ch{position:relative;display:block;overflow:hidden;background:radial-gradient(80% 70% at 50% 60%,color-mix(in srgb,var(--c),#fff 30%),var(--c))}
+.ch img{position:absolute;left:50%;top:9%;height:178%;width:auto;max-width:none;translate:-50% 0;transition:transform .3s cubic-bezier(.2,.8,.2,1)}.ch .ph0{inset:0;translate:none;width:100%;height:100%;object-position:50% 18%}
+.five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:40px}
+.five button{display:flex;flex-direction:column;width:100%;height:100%;padding:0;border:0;border-radius:24px;overflow:hidden;font:inherit;color:inherit;text-align:left;background:var(--deep);cursor:pointer;transition:background .2s}
+.five button:hover{background:var(--gold);color:var(--ink)}.five button:hover img{transform:scale(1.06)}
+.five .ch{height:clamp(220px,24vw,340px);width:100%}.lb{display:block;padding:.9em 1em 1.1em}.lb b{display:block;font-size:1.25em;font-weight:800;line-height:1.12}.lb small{font-size:.95em;opacity:.8}
+#show{background:linear-gradient(var(--night),#07402c 40%,var(--night))}
 
-/* 2027 */
-.bill{display:flex;flex-wrap:wrap;gap:.12em .75em;margin-top:36px;font-size:clamp(25px,5.3vw,72px);font-weight:800;font-stretch:90%;line-height:1.12;letter-spacing:-.02em}
-.bill li{transition:opacity .2s,color .2s}.bill li:last-child{color:var(--green)}
-.bill.pick li{opacity:.14}.bill.pick li.on{opacity:1;color:var(--green)}
-.kinds{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
-.kinds button{font:600 16px Archivo,Arial,sans-serif;color:var(--ink);background:#f0eee8;border:0;border-radius:99px;min-height:46px;padding:0 20px;cursor:pointer;transition:background .15s}
-.kinds button:hover{background:#dedacd}.kinds button[aria-pressed=true]{background:var(--ink);color:#fff}
+#news{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(28px,5vw,80px);align-items:stretch}
+#news figure{position:relative;min-height:380px}#news img{position:absolute;inset:0;width:100%;height:100%;border-radius:26px;object-position:62% 50%}
+.news{margin-top:26px}
+.news a{display:grid;grid-template-columns:minmax(0,1fr) 24px;gap:4px 24px;padding:20px 0;border-top:1px solid var(--line);text-decoration:none;transition:color .15s}.news a:hover{color:var(--gold)}
+.news p{grid-row:2;color:var(--soft)}.news svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;align-self:center}
 
-#news{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(28px,5vw,72px);align-items:stretch}
-#news figure{position:relative;min-height:340px}#news figure img{position:absolute;inset:0;height:100%;object-position:62% 50%}
-.news{margin-top:32px;border-top:2px solid var(--ink)}
-.news a{display:grid;grid-template-columns:minmax(0,1fr) 22px;gap:4px 24px;padding:18px 0;transition:padding .2s;border-bottom:1px solid var(--line);text-decoration:none}
-.news a:hover{padding-left:12px}.news a:hover h3{color:var(--green)}.news p{grid-row:2}
-.news svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;align-self:center}
+/* photo bands */
+.photo{position:relative;overflow:hidden;min-height:min(780px,88vh);display:flex;align-items:end}
+.bgp{position:absolute;inset:0;width:100%;height:100%}
+.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#052018f2 12%,#052018a6 45%,#05201800 72%),linear-gradient(#0000 65%,#052018)}
+.photo>div{position:relative;z-index:1;max-width:620px}.photo p{margin-top:16px;line-height:1.45}
+#about .bgp{left:auto;width:78%}#about::after{background:linear-gradient(90deg,var(--night) 22%,#052018b8 46%,#05201800 74%),linear-gradient(#0000 70%,var(--night))}
+#nums{padding-top:0}#nums h3{color:var(--gold)}
+#nums dl{display:grid;grid-template-columns:repeat(6,auto);justify-content:space-between;gap:26px 24px;margin-top:18px}
+#nums dd{font-size:clamp(34px,4.3vw,64px);font-weight:900;font-stretch:115%;letter-spacing:-.04em;line-height:1}#nums dt{color:var(--soft);margin-top:4px}
 
-/* about */
-#about{background:#f0eee8;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,6vw,88px);align-items:stretch}
-#about p{max-width:60ch;margin-top:18px}
-#about figure{position:relative;min-height:340px}
-#about img{position:absolute;inset:0;height:100%;object-position:40% 50%}
-.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 20px;margin-top:22px}
-#about h3{margin-top:44px;padding-top:18px;border-top:2px solid var(--ink)}
-.nums div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
-.nums dd{font-size:clamp(25px,3.1vw,40px);font-weight:800;font-stretch:112%;letter-spacing:-.03em;line-height:1.1}
+/* winners */
+#games{background:var(--deep)}
+.wins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.wins li{background:var(--night);border-radius:26px;overflow:hidden;display:flex;flex-direction:column}.wins .ch{height:210px}.wins li>div{padding:20px 24px 26px}
+.wins small{font-size:16px;color:var(--soft)}.wins strong,.w3 strong{display:block;font-size:clamp(32px,3.7vw,54px);font-weight:900;font-stretch:115%;letter-spacing:-.04em;line-height:1.1;color:var(--gold);white-space:nowrap}
+.wins h3{margin-top:8px}.wins p{margin-top:8px;font-size:17px;line-height:1.42;color:#e4eee8}
 
-/* results */
-.res{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);margin-top:34px}
-.res table{margin:0}.res figure{position:relative;overflow:clip;display:flex;flex-direction:column}.res img{flex:1;height:0;min-height:300px;object-position:50% 30%}.res figcaption{background:#fff;position:relative;z-index:1;margin:0;padding-top:10px}
-table{width:100%;border-collapse:collapse;margin-top:34px;text-align:left}
-th,td{padding:18px 24px 18px 0;border-bottom:1px solid var(--line);vertical-align:top}
-thead th{font-size:15px;font-weight:500;color:var(--soft);padding-block:0 10px;border-bottom:2px solid var(--ink)}
-tbody th{font-size:20px;line-height:1.3;font-weight:700}
-tbody th small{display:block;font-size:15px;font-weight:400;color:var(--soft)}
-td b{font-size:18px}
-td:last-child,th:last-child{padding-right:0;text-align:right;font-weight:700;white-space:nowrap}
-
-/* 2026 */
-#champions{background:var(--green);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:40px clamp(32px,6vw,88px);align-items:end}
-#champions p{margin-top:16px;max-width:52ch}
-#champions :focus-visible{outline-color:#fff}
-.bars li+li{margin-top:18px}
-.bars span{display:flex;justify-content:space-between;gap:12px;font-weight:600;font-size:18px}
-.bars i{border-radius:10px;transform-origin:0 0;transition:transform 1s cubic-bezier(.2,.8,.2,1);display:block;height:34px;width:var(--w);background:#fff;opacity:.5;margin-top:6px}
-.bars li:first-child i{background:var(--gold);opacity:1;height:72px}
-.bars li:first-child span{font-size:clamp(26px,3.2vw,40px);font-weight:800;font-stretch:115%;line-height:1.1}
-.bars p{font-size:15px}
-
-/* 2025 */
-#falcons{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:32px clamp(28px,5vw,72px)}
-#falcons figure{align-self:start}
-#falcons img{aspect-ratio:952/517}
-figcaption{font-size:15px;color:var(--soft);margin-top:10px}
-.win{font-size:24px;font-weight:700;line-height:1.3;margin:16px 0 10px}
-.how{grid-column:1/-1;border-top:2px solid var(--ink);padding-top:20px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 32px}
-.how ol{display:contents;counter-reset:s}
-.how li{counter-increment:s}
-.how li::before{content:counter(s) ". ";font-weight:700}
-
-/* wait to grow until you reach them */
+#champions{background:var(--green);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:40px clamp(32px,6vw,88px);align-items:end}
+#champions p{margin-top:16px;max-width:50ch}
+.bars li+li{margin-top:20px}.bars span{display:flex;justify-content:space-between;gap:12px;font-size:20px}
+.bars i{border-radius:12px;transform-origin:0 0;transition:transform 1s cubic-bezier(.2,.8,.2,1);display:block;height:38px;width:var(--w);background:#fff;opacity:.45;margin-top:6px}
+.bars li:first-child i{background:var(--gold);opacity:1;height:92px}.bars li:first-child span{font-size:clamp(26px,3.6vw,50px);font-weight:900;font-stretch:118%;line-height:1.1}
 .bars.wait i{transform:scaleX(.04)}.bars li:nth-child(2) i{transition-delay:.12s}.bars li:nth-child(3) i{transition-delay:.24s}
+.win{font-size:clamp(23px,2.4vw,34px);font-weight:800;line-height:1.2}
+#how{padding-top:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 36px}#how ol{display:contents;counter-reset:s}#how li{counter-increment:s;font-size:19px;line-height:1.35}
+#how li::before{content:counter(s);display:block;font-size:52px;font-weight:900;font-stretch:115%;line-height:1;color:var(--gold);margin-bottom:8px}
 
 /* video */
-#video{background:var(--ink);color:#fff}
-#video .lead{color:#cfcabd}
-.vids{display:grid;grid-template-columns:minmax(0,2.12fr) minmax(0,1fr);gap:28px 24px;margin-top:34px}
-.vids a{text-decoration:none}.vids a:first-child{grid-row:span 2}
-.vids span{position:relative;display:block;overflow:hidden;margin-bottom:12px}
-.vids img{aspect-ratio:16/9;transition:transform .5s}
-.vids a:hover img{transform:scale(1.04)}
-.vids svg{position:absolute;left:0;bottom:0;width:64px;height:64px;padding:18px;background:var(--gold);fill:var(--ink)}
-.vids a:first-child svg{width:88px;height:88px;padding:25px}
-.vids a:first-child h3{font-size:26px}
-.vids a:focus-visible{outline-color:var(--gold)}
+#video{background:var(--deep)}
+.vids{display:grid;grid-template-columns:minmax(0,2.12fr) minmax(0,1fr);gap:28px 24px;margin-top:40px}.vids a{text-decoration:none}.vids a:first-child{grid-row:span 2}
+.vids span{position:relative;display:block;overflow:hidden;margin-bottom:12px;border-radius:24px}.vids img{width:100%;aspect-ratio:16/9;transition:transform .5s}.vids a:hover img{transform:scale(1.04)}
+.vids svg{position:absolute;left:14px;bottom:14px;width:60px;height:60px;padding:17px 15px 17px 19px;border-radius:50%;background:var(--gold);fill:var(--ink)}.vids a:first-child svg{width:88px;height:88px;padding:26px 23px 26px 29px}
 
 /* tickets */
-.tk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
-.tk li{padding:30px 28px;background:var(--gold);border-radius:20px;--n:13px;-webkit-mask:radial-gradient(circle var(--n) at 0 86px,#0000 98%,#000) 0 0/51% 100% no-repeat,radial-gradient(circle var(--n) at 100% 86px,#0000 98%,#000) 100% 0/51% 100% no-repeat;mask:radial-gradient(circle var(--n) at 0 86px,#0000 98%,#000) 0 0/51% 100% no-repeat,radial-gradient(circle var(--n) at 100% 86px,#0000 98%,#000) 100% 0/51% 100% no-repeat;position:relative;transition:transform .2s}
-.tk li:hover{transform:translateY(-5px)}.tk li:last-child{background:var(--green);color:#fff}
-.tk li::before{content:"";position:absolute;left:24px;right:24px;top:85px;border-top:2px dashed currentColor;opacity:.4}
-.tk p{font-size:clamp(30px,3.9vw,50px);font-weight:800;font-stretch:108%;letter-spacing:-.03em;line-height:1.1;margin:52px 0 10px;white-space:nowrap}
-.tk small{font-size:.45em;font-weight:600;letter-spacing:0}
-.note{margin-top:20px;font-weight:600}
+.tk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
+.tk li{--n:14px;--y:4.6em;color:var(--ink);padding:1.5em 1.6em 1.7em;background:var(--gold);border-radius:24px;position:relative;-webkit-mask:radial-gradient(circle var(--n) at 0 var(--y),#0000 98%,#000) 0 0/51% 100% no-repeat,radial-gradient(circle var(--n) at 100% var(--y),#0000 98%,#000) 100% 0/51% 100% no-repeat;mask:radial-gradient(circle var(--n) at 0 var(--y),#0000 98%,#000) 0 0/51% 100% no-repeat,radial-gradient(circle var(--n) at 100% var(--y),#0000 98%,#000) 100% 0/51% 100% no-repeat}
+.tk li:last-child{background:#fff}.tk li::before{content:"";position:absolute;left:26px;right:26px;top:calc(var(--y) - 1px);border-top:2px dashed currentColor;opacity:.45}
+.tk h3{font-size:1.4em}.tk p{margin:2.6em 0 .5em;font-weight:700;white-space:nowrap}.tk b{font-size:3.6em;font-weight:900;font-stretch:112%;letter-spacing:-.04em;line-height:1}.tk span{line-height:1.35;display:block}
 
-/* dates */
+/* dates and rules */
 #schedule{padding-top:0}
-.time{margin-top:32px;border-top:2px solid var(--ink)}
-.time li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:4px 32px;padding:16px 0;border-bottom:1px solid var(--line)}
-.time b{font-size:20px;line-height:1.35}
-.rules>div{background:#f0eee8;border-radius:20px;padding:26px 28px}
-.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:44px}
-.rules h3{font-size:25px;margin-bottom:10px}
-.rules li{padding:5px 0 5px 20px;position:relative}
-.rules li::before{content:"";position:absolute;left:0;top:15px;width:8px;height:8px;border-radius:50%;background:var(--green)}
+.tl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:44px}
+.tl li{border-top:4px solid var(--gold);padding:1.3em 1.4em 0 0;position:relative}.tl li::before{content:"";position:absolute;left:0;top:-12px;width:20px;height:20px;border-radius:50%;background:var(--gold)}
+.tl small{font-size:.95em;color:var(--soft)}.tl b{display:block;font-size:1.75em;font-weight:900;font-stretch:115%;letter-spacing:-.03em;line-height:1.05;margin:.1em 0 .35em}.tl span{display:block;line-height:1.35}
+.ru{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:16px;margin-top:56px}
+.ru>div{border-radius:24px;padding:1.4em 1.5em 1.6em;background:var(--green)}.ru .b{background:var(--gold);color:var(--ink)}.ru .c{background:#fff;color:var(--ink)}
+.ic{display:block;width:2.6em;height:2.6em;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}.ru .ic{stroke-width:3.2;margin-left:-.25em}
+.ru h3{font-size:1.5em;margin:.35em 0 .5em}.ru li{line-height:1.3;padding:.25em 0;font-size:1.05em}
 
-/* tips */
-#tips{background:#f0eee8;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:32px clamp(32px,6vw,88px)}
-#tips li{font-size:clamp(19px,2vw,24px);line-height:1.35;font-weight:600;padding:18px 0;border-bottom:1px solid #c9c4b7}
-#tips li:first-child{padding-top:4px}
+.tips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
+.tips li{background:var(--deep);border-radius:24px;padding:1.5em 1.4em 1.6em}.tips .ic{color:var(--gold);width:3.4em;height:3.4em;stroke-width:1.7}.tips b{display:block;font-size:1.2em;line-height:1.25;font-weight:700;margin-top:1em}
+#tips{padding-top:0}
+
+footer{background:var(--gold);color:var(--ink);padding:clamp(48px,6vw,84px) var(--pad) 28px;position:relative;overflow:hidden}
+footer h2{font-size:clamp(48px,8.6vw,136px);line-height:.88;max-width:6.2em}
+.ft{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1.6fr) auto;gap:16px 40px;padding-top:20px;border-top:3px solid var(--ink);font-size:15px;position:relative;z-index:1;background:var(--gold)}
+.cheer{display:flex;justify-content:flex-end;gap:12px;margin-top:-5vw;height:clamp(170px,20vw,320px)}.cheer img{height:122%;width:auto}footer :focus-visible{outline-color:var(--ink)}
 
 /* our presentation */
-#deck{--u:min(1vw,calc((100vh - 76px)/52));--bg:#062a1d;--fg:#fff;position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:var(--bg);color:var(--fg);overflow:hidden;transition:background .25s}
-#deck[open]{display:flex;flex-direction:column}
-#deck.wh{--bg:#fff;--fg:#15130e}#deck.gd{--bg:#cda54b;--fg:#15130e}#deck.gn{--bg:#0a5a3a}
-#deck .top{position:absolute;z-index:3;inset:12px 14px auto;display:flex;align-items:center;gap:8px;pointer-events:none}
-#deck .top>*{pointer-events:auto;font:600 15px/1 Archivo,Arial,sans-serif;color:#fff;background:#0b120ebf;border:0;border-radius:99px;min-height:44px;min-width:44px;display:flex;align-items:center;justify-content:center;padding:0 16px;white-space:nowrap}
-#deck [hidden]{display:none!important}
-#deck button{cursor:pointer}#deck svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
-#deck #d-x,#deck #d-full{padding:0}#deck #d-n{margin-right:auto;font-variant-numeric:tabular-nums}
-#deck .top button:hover,#deck .top button[aria-pressed=true]{background:var(--gold);color:var(--ink)}
-#deck .bot{flex:none;display:flex;align-items:center;gap:14px;padding:8px 14px 12px}
-#deck .bot button{font:700 17px/1 Archivo,Arial,sans-serif;min-height:52px;min-width:52px;border:0;border-radius:99px;display:grid;place-items:center;color:var(--fg);background:color-mix(in srgb,var(--fg) 12%,transparent)}
-#deck .bot #d-next{padding:0 34px;background:var(--gold);color:var(--ink)}#deck.gd .bot #d-next{background:var(--ink);color:#fff}#deck .bot button:disabled{opacity:.35;pointer-events:none}
-#d-p{flex:1;display:flex;gap:4px;max-width:560px;margin:auto}#d-p i{flex:1;height:5px;border-radius:9px;background:var(--fg);opacity:.2;transition:opacity .25s}#d-p .ok{opacity:1}
-#deck :focus-visible{outline-color:#1fa36a}#d-sl:focus-visible{outline:none}
+#deck{--u:min(1vw,calc((100vh - 72px)/53));--bg:var(--night);--fg:#fff;position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:var(--bg);color:var(--fg);overflow:hidden;transition:background .25s}
+#deck[open]{display:flex;flex-direction:column}#deck.gd{--bg:var(--gold);--fg:var(--ink)}#deck.gn{--bg:var(--green)}
+#deck [hidden]{display:none!important}#deck button{cursor:pointer}
+#deck .top svg,#deck .bot svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+#deck .top{position:absolute;z-index:3;left:14px;bottom:13px;display:flex;align-items:center;gap:8px}
+#deck .top>*{font:700 15px/1 Archivo,Arial,sans-serif;color:var(--fg);background:color-mix(in srgb,var(--fg) 13%,transparent);border:0;border-radius:99px;min-height:46px;min-width:46px;display:flex;align-items:center;justify-content:center;padding:0 16px;white-space:nowrap}
+#deck #d-x,#deck #d-full{padding:0}#deck #d-n{background:none;padding:0 6px;min-width:74px;font-variant-numeric:tabular-nums}
+#deck .top button:hover,#deck .top button[aria-pressed=true]{background:var(--fg);color:var(--bg)}
+#deck .bot{flex:none;display:flex;align-items:center;gap:14px;padding:10px 14px 10px 350px;height:72px}
+#deck .bot button{font:800 17px/1 Archivo,Arial,sans-serif;min-height:52px;min-width:52px;border:0;border-radius:99px;display:grid;place-items:center;color:var(--fg);background:color-mix(in srgb,var(--fg) 13%,transparent)}
+#deck .bot #d-next{padding:0 36px;background:var(--gold);color:var(--ink)}#deck.gd .bot #d-next{background:var(--ink);color:#fff}#deck .bot button:disabled{opacity:.35;pointer-events:none}
+#d-p{flex:1;display:flex;gap:4px;order:-1;max-width:620px;margin:0 auto}#d-p i{flex:1;height:5px;border-radius:9px;background:var(--fg);opacity:.2;transition:opacity .25s}#d-p .ok{opacity:1}
+#deck.gd :focus-visible{outline-color:var(--ink)}#d-sl:focus-visible{outline:none!important}
 .sl{flex:1;min-height:0;display:flex;overflow:auto hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
-.sl>section{flex:0 0 100%;height:100%;padding:0;scroll-snap-align:start;scroll-snap-stop:always;position:relative;overflow:hidden;display:grid;grid-template:minmax(0,1fr)/minmax(0,1.2fr) minmax(0,1fr);background:#fff;font-size:calc(max(14px,var(--u)*1.75)*var(--f,1));line-height:1.4}
-.sl .flat{grid-template-columns:minmax(0,1fr)}.sl .gd{background:var(--gold)}.sl .gn{background:var(--green);color:#fff}.sl .dk{background:#062a1d;color:#fff}.sl .wh{color:var(--ink)}
-.sl .pic{order:2;width:100%;height:100%}
-.sl .tx{height:100%;overflow:hidden auto;display:flex;padding:68px calc(var(--u)*5) 12px}.sl .tx>div{margin:auto;width:100%;max-width:calc(var(--u)*88)}
-.sl h2{font-size:2.9em;line-height:1.04}.sl h3{font-size:1.4em}.sl p{margin-top:.6em}.sl .big{font-size:1.35em;line-height:1.3;font-weight:600;max-width:36ch}
-.sl .btn{background:var(--gold);color:var(--ink);font-size:1.15em;border-radius:99px;padding:.85em 1.6em}
-.sl h2+ul,.sl h2+dl,.sl h2+div,.sl .parts,.sl .kv{margin-top:1.4em}
-.sl .cov h2{font-size:5.2em;font-weight:900;line-height:.86;letter-spacing:-.045em}.cov h2,.cov p{position:relative}.sl .cov .full{position:absolute;inset:auto 0 0;height:70%;opacity:.6;-webkit-mask-image:linear-gradient(#0000,#000 60%);mask-image:linear-gradient(#0000,#000 60%)}.sl .cov .cupp{position:absolute;width:auto;height:94%;right:calc(var(--u)*6);bottom:0}
-.parts button{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:44px;font:inherit;color:inherit;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:.5em 0;transition:padding .2s}.parts button:hover{padding-left:10px;color:var(--green)}.parts b{font-size:1.3em;line-height:1.2}.parts span{color:var(--soft);white-space:nowrap}
-.kv{border-top:2px solid}.kv div{display:flex;justify-content:space-between;gap:16px;padding:.5em 0;border-bottom:1px solid var(--line)}.kv dt{color:var(--soft)}.kv dd{font-weight:700}
-.huge{display:grid;grid-template-columns:repeat(2,minmax(0,auto));justify-content:start;gap:1.6em 5em}.huge div{display:flex;flex-direction:column-reverse}.huge dt{font-weight:600;font-size:1.2em}.huge dd{white-space:nowrap;font-size:4.3em;font-weight:900;font-stretch:112%;letter-spacing:-.04em;line-height:1}
-.gm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1.4em}.gm li{padding:.5em 0;border-bottom:1px solid var(--line)}.gm b{display:block;font-size:1.4em;font-weight:800;line-height:1.15}.gm span{color:var(--soft)}
-.sl .quo{font-size:1.15em;line-height:1.35;font-weight:600;color:var(--green);margin-top:1.2em}
-.rw li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.1em 1em;align-items:end;padding:.75em 0;border-top:1px solid #ffffff4d}.rw small{display:block;font-size:.95em;opacity:.85}.rw b{font-size:1.5em;line-height:1.15}.rw em{font-style:normal;font-weight:700;color:#ffdf94}.rw p{grid-column:1/-1;margin-top:.2em}
-.rw.dt li{border-color:var(--line);grid-template-columns:minmax(0,1fr)}.rw.dt li:first-child{border-top:2px solid}
-.tks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1em}.tks li{background:var(--gold);color:var(--ink);border-radius:20px;padding:1.4em 1.3em;display:flex;flex-direction:column}.tks li:last-child{background:#fff}.tks b{font-size:2.9em;font-weight:800;font-stretch:108%;letter-spacing:-.03em;line-height:1.1;margin-top:.5em;white-space:nowrap}.tks small{font-size:.42em;letter-spacing:0}
-.ru{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:3em}.ru h3{padding-bottom:.35em;border-bottom:2px solid;margin-bottom:.4em}.ru li{padding:.22em 0;font-size:1.15em}
-.why li{font-size:1.4em;line-height:1.3;font-weight:600;padding:.6em 0;border-top:1px solid #8886}.why li:first-child{border-top:2px solid}
-.phs{display:grid;grid-template:repeat(2,calc(var(--u)*17))/1.6fr 1fr;gap:10px}.phs img{height:100%;border-radius:16px}.phs img:first-child{grid-row:span 2}
-.sl .end h2{font-size:6.4em;font-weight:900}
-#d-note{flex:none;max-height:30vh;overflow:auto;margin:8px 14px 0;background:#15130e;color:#fff;border-radius:18px;font-size:18px;line-height:1.45;padding:14px 18px}
-@media(max-width:760px) and (orientation:portrait){
-.sl>section{display:flex;flex-direction:column;font-size:calc(17px*var(--f,1))}
-.sl .pic{order:0;height:0;flex:1 0 33%}.sl .tx{flex:0 1 auto;height:auto;min-height:0;padding:18px 20px 10px}.sl .flat .tx{flex:1}.sl .flat .tx{padding-top:72px}.sl .tx>div{margin:0;max-width:none}.sl .flat:not(.cov) .tx>div{margin:auto 0}
-.sl h2{font-size:1.95em}.sl .big{font-size:1.15em}.sl h2+ul,.sl h2+dl,.sl h2+div,.sl .parts,.sl .kv{margin-top:.8em}
-.sl .cov h2{font-size:min(3.4em,14.4vw)}.sl .cov .cupp{height:62%;right:-6%}
-.huge{grid-template-columns:minmax(0,1fr);gap:1.1em}.huge dd{font-size:3.1em}
-.gm b{font-size:1.15em}.rw b{font-size:1.25em}.why li{font-size:1.15em}
-.tks{grid-template-columns:minmax(0,1fr);gap:10px}.tks li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0 12px;padding:1.1em 1.2em}.tks b{font-size:2em;margin:0;grid-row:span 2}.tks p{margin-top:.2em;grid-column:1}
-.ru{grid-template-columns:minmax(0,1fr);gap:1.1em}.ru li{font-size:1.05em}
-.phs{grid-template:42vh 20vh/repeat(2,minmax(0,1fr))}.phs img:first-child{grid-row:auto;grid-column:1/-1}
-.sl .end h2{font-size:3.6em}
+.sl>section{flex:0 0 100%;height:100%;padding:0;scroll-snap-align:start;scroll-snap-stop:always;position:relative;overflow:hidden;display:flex;background:var(--night);color:#fff;font-size:calc(max(13px,var(--u)*1.7)*var(--f,1));line-height:1.35}
+.sl .gd{background:var(--gold);color:var(--ink)}.sl .gn{background:var(--green)}
+.sl .bg::after{content:"";position:absolute;inset:0;background:#052018c4}.sl .side::after{background:linear-gradient(90deg,#052018 24%,#052018c9 46%,#05201800 76%)}.sl .side .bgp{left:auto;width:74%}
+.sl .tx{position:relative;z-index:1;width:100%;overflow:hidden auto;display:flex;padding:calc(var(--u)*3) calc(var(--u)*5) calc(var(--u)*1.5)}.sl .tx>div{margin:auto;width:100%;max-width:calc(var(--u)*92)}.sl .side .tx>div{margin-left:0;max-width:calc(var(--u)*50)}
+.sl h2{font-size:3.3em;line-height:.98}.sl h2.xl{font-size:4.6em;line-height:.9;margin:.12em 0 .2em}.sl p{margin-top:.7em}.sl .big{font-size:1.35em;line-height:1.28;font-weight:700;max-width:46ch}.sl .side p{max-width:38ch}
+.sl ul,.sl ol,.sl dl,.sl .ru,.sl .phs{margin-top:1.6em}.sl .ru ul{margin:0}
+.sl .cov::after{background:linear-gradient(90deg,#052018eb 15%,#05201855 70%)}.sl .cov h2{font-size:5.7em;font-weight:900;line-height:.85;letter-spacing:-.045em}.sl .cov .tx{position:static}.cov h2,.cov p{position:relative}.sl .cov .cupp{position:absolute;height:98%;width:auto;right:calc(var(--u)*3);bottom:-2%}.sl .cov .tx>div{max-width:calc(100% - var(--u)*32);margin-left:0;z-index:1}.sl .cov .cupp{z-index:-1}
+.sl .five{gap:.7em}.sl .five .ch{height:calc(var(--u)*21)}
+.facts{display:flex;flex-wrap:wrap;gap:1em 2.4em}.facts dt{color:var(--soft)}.facts dd{font-size:1.3em;font-weight:800}
+.huge{display:grid;grid-template-columns:1fr 1.45fr;gap:.7em}.huge div{display:flex;flex-direction:column-reverse;justify-content:flex-end;background:var(--ink);color:#fff;border-radius:1em;padding:1.5em 1.6em}.huge div:nth-child(2){background:var(--green)}.huge div:nth-child(3){background:#fff;color:var(--ink)}
+.huge dt{font-size:1.3em;font-weight:600}.huge dd{font-size:5em;font-weight:900;font-stretch:115%;letter-spacing:-.045em;line-height:1;white-space:nowrap}
+.six{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.6em}.six li{background:var(--deep);border-radius:1.1em;overflow:hidden}.six .ch{height:calc(var(--u)*20)}.six .lb{padding:.8em .9em 1em}.six .lb b{font-size:1.15em}
+.sl .quo{font-size:1.35em;line-height:1.3;font-weight:700;color:var(--gold);margin-top:1em}
+.w3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8em}.w3 li{background:var(--night);border-radius:1.2em;overflow:hidden}.w3 .ch{height:calc(var(--u)*13)}.w3 li>div{padding:1em 1.3em 1.3em}.w3 small{font-size:1em;color:var(--soft)}.w3 strong{font-size:2.9em}.w3 h3{font-size:1.45em;margin-top:.1em}.w3 p{margin-top:.4em;font-size:1.02em}
+.vid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:calc(var(--u)*4);align-items:center}.vid a{position:relative;display:block;border-radius:1.4em;overflow:hidden;text-decoration:none}.vid img{width:100%;aspect-ratio:16/9}
+.vid a span{position:absolute;left:1em;bottom:1em;display:flex;align-items:center;gap:.5em;background:var(--gold);color:var(--ink);font-size:1.25em;font-weight:800;padding:.7em 1.3em .7em 1em;border-radius:99px}.vid a:hover span{background:#fff}.vid svg{width:1.3em;height:1.3em;fill:currentColor}
+.sl .tk{gap:1em}.sl .tk li{padding-block:1.6em 2em}.sl .tk h3{font-size:1.6em}.sl .tk{font-size:1.1em}
+.sl .ru{gap:.8em}.sl .ru>div{border-radius:1.2em}.sl .ru li{font-size:1.2em}.sl .ru h3{font-size:1.75em}.sl .ru .a{background:var(--green)}
+.why li{font-size:1.5em;line-height:1.25;font-weight:700;padding:.75em 0;border-top:2px solid var(--line)}
+.phs{display:grid;grid-template:repeat(2,calc(var(--u)*18.500))/1.7fr 1fr;gap:.7em}.phs img{width:100%;height:100%;border-radius:1em}.phs img:first-child{grid-row:span 2}
+.sl .tips{gap:.8em}.sl .tips li{background:#0a3324e6;border-radius:1.2em}.sl .tips b{font-size:1.4em}
+.sl .end h2{font-size:7.4em;line-height:.85}.sl .end .cheer{height:calc(var(--u)*20);margin-top:-1em;gap:1em}.sl .end .tx{padding-bottom:0}.sl .end .tx>div{margin-bottom:0}.sl .cheer img{height:118%}
+#d-note{flex:none;max-height:28vh;overflow:auto;margin:8px 14px 0;background:#fff;color:var(--ink);border-radius:18px;font-size:19px;line-height:1.4;padding:14px 20px;position:relative;z-index:2}
+@media(max-height:480px){#deck{--u:min(1vw,calc((100vh - 60px)/44))}#deck .bot{height:60px;padding-block:4px}#deck .top{bottom:7px}}
+
+@media(max-width:1000px){
+.kinds{grid-template-columns:repeat(2,minmax(0,1fr))}.kinds li,.kinds li:first-child{height:400px}.kinds img{height:96%}
+#nums dl{grid-template-columns:repeat(3,minmax(0,1fr))}#how{grid-template-columns:repeat(3,minmax(0,1fr))}#how h3{grid-column:1/-1}
+.tips{grid-template-columns:repeat(2,minmax(0,1fr))}.sl .tips{grid-template-columns:repeat(4,minmax(0,1fr))}
+#links{gap:18px}
 }
-@media(max-height:480px){#deck .bot{padding-block:4px 6px}#deck .bot button{min-height:44px}.sl .tx{padding-top:62px}}
-
-footer{background:var(--gold);padding:clamp(48px,6vw,80px) var(--pad) 28px}
-footer h2{font-size:clamp(36px,7vw,92px);font-weight:900;letter-spacing:-.035em}
-footer div{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1.4fr) auto;gap:16px 40px;margin-top:44px;padding-top:18px;border-top:2px solid var(--ink);font-size:15px}
-
 @media(max-width:760px){
-nav{flex-wrap:wrap;gap:0}nav b a{padding:10px 0 2px}nav div{width:100%;margin:0}nav div a{padding:12px 0 9px}
-html{scroll-padding-top:92px}
-#about,#champions,#falcons,#tips,#news,.res{grid-template-columns:minmax(0,1fr)}
-header{min-height:0;padding:26px 16px 24px}h1{font-size:14.6vw}.intro{max-width:none;margin-top:14px}.intro .date{margin-top:min(330px,62vw);padding:0;max-width:33%}.cup{height:min(440px,104vw);right:-7vw;bottom:-20px}.city{height:56%}.beams i{left:72%}
-#play{grid-template-columns:minmax(0,1fr);min-height:0}#play::before{display:none}#play>img{position:static;grid-column:1;grid-row:1;width:100%;height:auto;aspect-ratio:5/4;object-position:51% 50%}#play>div{grid-row:2;padding:32px 16px 48px}
-#news figure{min-height:0;height:260px}.res figure img{flex:none;height:min(92vw,380px);min-height:0;object-position:50% 22%}
-#about figure{min-height:0;height:300px}
-.nums,.how{grid-template-columns:repeat(2,minmax(0,1fr))}.how h3{grid-column:1/-1}.how li:last-child{grid-column:1/-1}
-thead{display:none}tbody tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:16px 0;border-bottom:1px solid var(--line)}
-table{border-top:2px solid var(--ink)}tbody th,td{border:0;padding:0}td:nth-child(2){grid-column:1/-1;grid-row:2}
-.rules{gap:14px;grid-template-columns:minmax(0,1fr)}
-footer div{grid-template-columns:minmax(0,1fr)}
+nav{flex-wrap:wrap;gap:0 12px;padding-block:7px 0}nav .btn{margin-left:auto}#links{order:3;width:100%;margin:0}
+html{scroll-padding-top:100px}
+header{min-height:0;padding-block:24px}h1{font-size:14.4vw}.intro{max-width:none;margin-top:14px}.intro p{font-size:19px}.intro .date{margin-top:min(330px,64vw);padding:0;max-width:50%}.cup{height:min(430px,104vw);right:-9vw;bottom:-20px}.beams i{left:72%}
+#play{display:block;min-height:0;padding-inline:0}#play>img{position:static;width:100%;height:auto;aspect-ratio:1;object-position:51% 50%;-webkit-mask-image:linear-gradient(#000 60%,#0000);mask-image:linear-gradient(#000 60%,#0000)}#play>div{padding:0 18px 40px;margin-top:-90px;max-width:none}#play .btn{width:100%}#play dl{justify-content:space-between;gap:10px}#play dd{font-size:36px}
+#news,#champions,#how{grid-template-columns:minmax(0,1fr)}#news figure{min-height:0;height:240px}
+.photo,#about{min-height:0;padding-top:min(78vw,400px)}.photo .bgp,#about .bgp{width:100%;height:min(100vw,520px)}.photo::after,#about::after{background:linear-gradient(#0000,var(--night) min(96vw,500px))}
+#how li{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:center}#how li::before{margin:0;font-size:44px}
+.wins,#show .five{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-18px;padding-inline:18px;scroll-padding-inline:18px;scrollbar-width:none;gap:12px}.wins li{flex:0 0 80%;scroll-snap-align:start}#show .five li{flex:0 0 60%;scroll-snap-align:start}#show .five .ch{height:240px}
+#page .tk,.tk,.ru,.vids{grid-template-columns:minmax(0,1fr)}.vids a:first-child{grid-row:auto}
+.tl{grid-template-columns:minmax(0,1fr)}.tl li{border-top:0;border-left:4px solid var(--gold);padding:0 0 1.6em 1.4em}.tl li::before{left:-12px;top:0}.tl li:last-child{padding-bottom:0}
+.ft{grid-template-columns:minmax(0,1fr)}.cheer{margin-top:18px;height:170px;justify-content:center;gap:4px}
 }
 @media(max-width:600px){
-.tk{grid-template-columns:minmax(0,1fr);gap:12px}
-.time li{grid-template-columns:minmax(0,1fr)}
-.vids{grid-template-columns:minmax(0,1fr)}.vids a:first-child{grid-row:auto}
+.kinds li,.kinds li:first-child{height:268px;padding:18px 16px}.kinds{gap:10px}.kinds h3{font-size:20px}.kinds p{font-size:15px}.kinds li:first-child{grid-column:1/-1}.kinds img{height:82%;bottom:-30%}.kinds li:first-child img{left:auto;right:4%;translate:none;height:130%;bottom:-48%}
+#page .tips{gap:10px}.tips li{padding:1.1em}.tips b{font-size:1.02em}
+}
+@media(max-width:760px) and (orientation:portrait){
+#deck .top{inset:12px 12px auto;bottom:auto}#deck .top>*,#deck #d-n{background:#052018c7;color:#fff;padding:0 15px;min-width:0}#deck #d-x,#deck #d-full{min-width:46px;padding:0}#deck #d-n{margin-right:auto}#deck .top button[aria-pressed=true]{background:#fff;color:var(--ink)}
+#deck .bot{padding:8px 12px 12px;height:auto}#d-p{order:0;gap:3px}#deck .bot #d-next{padding:0 32px}
+.sl>section{font-size:calc(17px*var(--f,1))}.sl .tx{padding:72px 18px 10px}.sl .tx>div,.sl .side .tx>div{max-width:none}
+.sl h2{font-size:2.15em}.sl h2.xl{font-size:2.6em}.sl .big{font-size:1.15em}.sl ul,.sl ol,.sl dl,.sl .ru,.sl .phs{margin-top:.9em}
+.sl .side .bgp{width:100%;height:58%}.sl .side::after{background:linear-gradient(#05201800 14%,#052018 52%)}.sl .side .tx>div{margin-bottom:6px}
+.sl .cov::after{background:linear-gradient(#052018e0 20%,#05201840 70%)}.sl .cov .tx>div{max-width:none;margin:0}.sl .cov h2{font-size:min(3.3em,14.2vw)}.sl .cov .cupp{height:64%;right:-5%}
+.sl .five,.sl .w3{grid-template-columns:minmax(0,1fr);gap:.5em}.sl .five button{flex-direction:row;align-items:center;border-radius:18px;height:4.8em}.sl .five .ch{height:100%;width:6.4em;flex:none}.sl .five .lb{padding:0 1em}
+.sl .ch img{top:6%;height:240%}.sl .ch .ph0{top:0;height:100%}
+.facts{display:grid;gap:.4em}.facts div{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:.4em}.facts dd{font-size:1.05em;text-align:right}
+.huge{grid-template-columns:minmax(0,1fr);gap:.5em}.huge div{padding:.9em 1.1em}.huge dd{font-size:2.9em}.huge dt{font-size:1.1em}
+.six{grid-template-columns:repeat(2,minmax(0,1fr))}.six .ch{height:calc((100vh - 460px)/3);min-height:70px}.sl .six .ch img{height:200%}.six .lb{padding:.45em .8em .6em}.sl .quo{font-size:1.05em}
+.w3 li{display:grid;grid-template-columns:5.6em minmax(0,1fr);border-radius:18px}.sl .w3 .ch{height:100%}.w3 li>div{padding:.6em .9em .8em}.w3 strong{font-size:1.75em;line-height:1.05}.w3 h3{font-size:1.15em}.w3 p{font-size:.95em;margin-top:.2em}
+.vid{grid-template-columns:minmax(0,1fr);gap:24px}
+.sl .tk{gap:.6em;font-size:1em;grid-template-columns:minmax(0,1fr)}.sl .tk li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:.2em 1em;padding:1em 1.3em;--y:50%;--n:10px}.sl .tk li::before{display:none}.sl .tk h3{font-size:1.25em}.sl .tk p{grid-column:2;grid-row:1/3;margin:0}.sl .tk b{font-size:2.3em}
+.sl .ru{gap:.5em}.sl .ru>div{border-radius:18px;padding:.8em 1.1em 1em;display:grid;grid-template-columns:2.4em minmax(0,1fr);align-items:center}.sl .ru .ic{width:1.8em;height:1.8em;margin:0}.sl .ru h3{font-size:1.3em;margin:.2em 0}.sl .ru ul{grid-column:2}.sl .ru li{font-size:1.05em;padding:.12em 0}
+.why li{font-size:1.15em;padding:.6em 0}
+.phs{grid-template:38vh 20vh/repeat(2,minmax(0,1fr))}.phs img:first-child{grid-row:auto;grid-column:1/-1}
+.sl .tips{grid-template-columns:repeat(2,minmax(0,1fr))}.sl .tips b{font-size:1.1em}
+.sl .end h2{font-size:3.7em}.sl .end .cheer{height:24vh;margin-top:1.5em;gap:0;justify-content:space-between}
+#d-note{margin-inline:12px;font-size:17px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before{animation:none!important;transition:none!important}}
+/* final sizes */
+.lead{text-wrap:pretty}.cheer{overflow:hidden}
+.huge dd{font-size:min(4.2em,calc(var(--u)*5.2))}.w3 strong{font-size:2.5em}
+.sl .cov h2{font-size:min(5.6em,calc(var(--u)*9))}.sl .tk{font-size:min(1.15em,calc(var(--u)*2.05))}.sl .tk h3{font-size:1.35em;white-space:nowrap}.sl .tk p{margin:2.4em 0 .5em}.sl .tk b{font-size:3.1em}.tk b{margin-right:.08em}
+.vid{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr)}.sl .vid h2{font-size:2.9em}.vid a span{font-size:1.05em;white-space:nowrap}
+@media(min-width:761px){footer h2{font-size:min(7vw,112px)}footer .cheer{height:min(14vw,195px);margin-top:max(-12vw,-172px)}}
+@media(max-width:1000px){.tk b{font-size:2.6em}.tk h3{font-size:1.15em}}
+@media(max-height:480px){.phs{grid-template-rows:repeat(2,calc(var(--u)*15))}.sl .five .ch{height:calc(var(--u)*19)}}
+@media(max-width:760px){.go{gap:8px}.go .btn{padding:15px 20px}.intro .date{font-size:16px}.intro .date b{font-size:23px}}
+@media(max-width:600px){#nums dl{grid-template-columns:repeat(2,minmax(0,1fr))}.kinds li:last-child{grid-column:1/-1}.kinds li:last-child img{left:auto;right:4%;translate:none;height:130%;bottom:-48%}.kinds li:first-child,.kinds li:last-child{height:230px}}
+@media(max-width:760px) and (orientation:portrait){.tk b{font-size:3.4em}.tk h3{font-size:1.4em}.huge dd{font-size:min(2.6em,10.3vw)}.w3 strong{font-size:1.7em}.sl .cov h2{font-size:min(3.3em,14.2vw)}.sl .tk{font-size:1em}.sl .tk p{margin:0}.sl .tk h3{font-size:1.15em}.sl .tk b{font-size:2.1em}.vid{grid-template-columns:minmax(0,1fr)}.sl .vid h2{font-size:2.15em}.vid a span{font-size:.95em}}
+@media(max-height:680px) and (max-width:760px) and (orientation:portrait){.six .ch{height:56px;min-height:0}.w3 li>div{padding-block:.4em .5em}.w3 p{font-size:.88em}}
 </style>
 </head>
 <body id="top">
 
 <nav aria-label="Main">
 <b><a href="#top">Our EWC project</a></b>
-<div id="links">
-<a href="#slides">Slides</a><a href="#next">2027</a><a href="#play">Play</a><a href="#news">News</a><a href="#about">About</a><a href="#games">Results</a><a href="#champions">Champions</a><a href="#video">Video</a><a href="#tickets">Tickets</a><a href="#schedule">Schedule</a><a href="#tips">Tips</a>
-</div>
+<div id="links"><a href="#play">Play</a><a href="#next">Games</a><a href="#news">News</a><a href="#about">About</a><a href="#games">Winners</a><a href="#video">Video</a><a href="#tickets">Tickets</a><a href="#schedule">Dates</a><a href="#tips">Tips</a></div>
+<a class="btn" href="#slides">Slides</a>
 </nav>
 
 <header>
@@ -273,26 +255,31 @@ footer div{grid-template-columns:minmax(0,1fr)}
 <p class="date"><b>July – August 2027</b> Riyadh, Saudi Arabia</p></div>
 </header>
 
-<section id="next">
-<h2>The 2027 games</h2>
-<p class="lead">These games are in the next Esports World Cup.</p>
-<div class="kinds" role="group" aria-label="Kind of game"><button type="button" id="k-all" data-k="" aria-pressed="true">All games</button><button type="button" id="k-s" data-k="s" aria-pressed="false">Shooting</button><button type="button" id="k-f" data-k="f" aria-pressed="false">Fighting</button><button type="button" id="k-t" data-k="t" aria-pressed="false">Team strategy</button><button type="button" id="k-c" data-k="c" aria-pressed="false">Thinking</button></div>
-<ul class="bill"><li data-k="s">Valorant</li><li data-k="f">Fatal Fury</li><li data-k="c">Chess</li><li data-k="t">Dota 2</li><li data-k="t">League of Legends</li><li data-k="f">Street Fighter 6</li><li data-k="s">Counter-Strike 2</li><li data-k="s">PUBG: Battlegrounds</li><li data-k="s">Fortnite Reload</li><li data-k="s">CrossFire</li><li>More games are coming soon!</li></ul>
-</section>
-
 <section id="play">
 <img src="img/game.jpg" alt="Our game: a player in an orange jacket fights a team of rivals on a shining stage">
 <div>
 <h2>Road to the Cup</h2>
 <p class="lead">We made our own game. Choose a player, win five stages and take the cup!</p>
 <button class="btn" id="start" type="button">Play now</button>
-<dl><div><dt>rounds</dt><dd>20</dd></div><div><dt>captains to beat</dt><dd>5</dd></div><div><dt>players</dt><dd>4</dd></div><div><dt>upgrades</dt><dd>24</dd></div></dl>
+<dl><div><dt>rounds</dt><dd>20</dd></div><div><dt>captains</dt><dd>5</dd></div><div><dt>players</dt><dd>4</dd></div><div><dt>upgrades</dt><dd>24</dd></div></dl>
 <p class="small">It opens on the full screen. You can play with a keyboard and mouse, or with your thumbs on a phone.</p>
 </div>
 </section>
 
+<section id="next">
+<h2>The 2027 games</h2>
+<p class="lead">These games are in the next Esports World Cup. More games are coming soon!</p>
+<ul class="kinds"><li class="bl"><div><h3>Shooting</h3><p>Valorant<br>Counter-Strike 2<br>PUBG: Battlegrounds<br>Fortnite Reload<br>CrossFire</p></div><img src="img/p/gunner.webp" alt="" loading="lazy"></li><li class="rd"><div><h3>Fighting</h3><p>Fatal Fury<br>Street Fighter 6</p></div><img src="img/p/runner.webp" alt="" loading="lazy"></li><li class="nv"><div><h3>Team strategy</h3><p>Dota 2<br>League of Legends</p></div><img src="img/p/tank.webp" alt="" loading="lazy"></li><li class="mg"><div><h3>Thinking</h3><p>Chess</p></div><img src="img/p/king.webp" alt="" loading="lazy"></li></ul>
+</section>
+
+<section id="show">
+<h2>Our presentation</h2>
+<p class="lead">Five students, five parts. Choose a part to open the slides.</p>
+<ul class="five"><li><button type="button" data-to="2"><span class="ch or"><img src="img/p/s1.webp" alt="" loading="lazy"></span><span class="lb"><b>What and where?</b><small>Student 1</small></span></button></li><li><button type="button" data-to="3"><span class="ch gr"><img src="img/p/s2.webp" alt="" loading="lazy"></span><span class="lb"><b>When and what games?</b><small>Student 2</small></span></button></li><li><button type="button" data-to="8"><span class="ch bl"><img src="img/p/s3.webp" alt="" loading="lazy"></span><span class="lb"><b>Ticket prices</b><small>Student 3</small></span></button></li><li><button type="button" data-to="9"><span class="ch pk"><img src="img/p/s4.webp" alt="" loading="lazy"></span><span class="lb"><b>Schedule and rules</b><small>Student 4</small></span></button></li><li><button type="button" data-to="11"><span class="ch em"><img src="img/p/s5.webp" alt="" loading="lazy"></span><span class="lb"><b>Why go?</b><small>Student 5</small></span></button></li></ul>
+</section>
+
 <section id="news">
-<figure class="zoom"><img src="img/player.jpg" alt="A player with a headset at a computer during a gaming event"></figure>
+<figure><img src="img/player.jpg" alt="A player with a headset at a computer during a gaming event"></figure>
 <div>
 <h2>Latest news</h2>
 <p class="lead">What is new for 2027? Click a story to read it on the official website.</p>
@@ -300,35 +287,27 @@ footer div{grid-template-columns:minmax(0,1fr)}
 </div>
 </section>
 
-<section id="about">
+<section id="about" class="photo">
+<img class="bgp" src="img/stage.jpg" alt="Players at their computers on stage at the Esports World Cup" style="object-position:40% 35%">
 <div>
 <h2>About the event</h2>
 <p>The Esports World Cup is the biggest video game event in the world. The best players play on a big stage, and thousands of fans watch them live.</p>
 <p>In 2025 it was in <b>Boulevard City, Riyadh</b>. It was seven weeks long, from <b>July 7 to August 24, 2025</b>. There were 8 festival areas and 4 arenas! In 2026 it was in Paris, and in 2027 it comes back to Riyadh.</p>
 <p>It is not only games: there is music, food, shops and fun for families too.</p>
-<h3>2025 in numbers</h3>
-<dl class="nums">
-<div><dt>games</dt><dd>24</dd></div><div><dt>players</dt><dd>2,000+</dd></div><div><dt>countries</dt><dd>100</dd></div>
-<div><dt>visitors</dt><dd>3M</dd></div><div><dt>prize money</dt><dd>$70M+</dd></div><div><dt>people watched online</dt><dd>750M</dd></div>
-</dl>
 </div>
-<figure class="zoom"><img src="img/stage.jpg" alt="Players at their computers on stage at the Esports World Cup"></figure>
+</section>
+<section id="nums" aria-label="2025 in numbers">
+<h3>2025 in numbers</h3>
+<dl>
+<div><dt>games</dt><dd>24</dd></div><div><dt>players</dt><dd>2,000+</dd></div><div><dt>countries</dt><dd>100</dd></div>
+<div><dt>visitors</dt><dd>3M</dd></div><div><dt>prize money</dt><dd>$70M+</dd></div><div><dt>watched online</dt><dd>750M</dd></div>
+</dl>
 </section>
 
 <section id="games">
 <h2>The games and who won in 2025</h2>
 <p class="lead">There were 24 games. Here are some of the most popular ones and their champions.</p>
-<div class="res"><table>
-<thead><tr><th>Game</th><th>Winner</th><th>Score or prize</th></tr></thead>
-<tbody>
-<tr><th scope="row">EA Sports FC 25<small>Football game</small></th><td><b>ManuBachoore (Team Liquid)</b><br>He beat Brice 5–3 and became world champion for the second time.</td><td>5–3</td></tr>
-<tr><th scope="row">PUBG Mobile<small>Phone game</small></th><td><b>Yangon Galacticos</b><br>A team from Myanmar. They were almost out, but they came back and won! It was the first title for Myanmar.</td><td>First title</td></tr>
-<tr><th scope="row">Valorant<small>Team shooting game</small></th><td><b>Team Heretics</b><br>They lost the first two maps against Fnatic, then won three in a row.</td><td>3–2</td></tr>
-<tr><th scope="row">League of Legends<small>Team game</small></th><td><b>Gen.G</b><br>A team from South Korea. Almost 8 million people watched the final live!</td><td>$600,000</td></tr>
-<tr><th scope="row">Tekken 8<small>Fighting game</small></th><td><b>Ulsan</b><br>He beat LowHigh. He also won in 2024, so he is champion two times in a row.</td><td>5–2</td></tr>
-<tr><th scope="row">Chess<small>Thinking game</small></th><td><b>Magnus Carlsen</b><br>The best chess player in the world beat Alireza Firouzja from Team Falcons.</td><td>$250,000</td></tr>
-</tbody></table>
-<figure><img src="img/magnus.jpg" alt="Magnus Carlsen sitting behind a chess board"><figcaption>Magnus Carlsen, the chess champion</figcaption></figure></div>
+<ul class="wins"><li><span class="ch pk"><img src="img/p/c3.webp" alt="" loading="lazy"></span><div><small>EA Sports FC 25, football game</small><strong>5–3</strong><h3>ManuBachoore</h3><p>He plays for Team Liquid. He beat Brice 5–3 and became world champion for the second time.</p></div></li><li><span class="ch bl"><img src="img/p/gunner.webp" alt="" loading="lazy"></span><div><small>PUBG Mobile, phone game</small><strong>First title</strong><h3>Yangon Galacticos</h3><p>From Myanmar. They were almost out, but they came back and won! It was the first title for Myanmar.</p></div></li><li><span class="ch or"><img src="img/p/nova.webp" alt="" loading="lazy"></span><div><small>Valorant, team shooting game</small><strong>3–2</strong><h3>Team Heretics</h3><p>They lost the first two maps against Fnatic, then won three in a row.</p></div></li><li><span class="ch nv"><img src="img/p/tank.webp" alt="" loading="lazy"></span><div><small>League of Legends, team game</small><strong>$600,000</strong><h3>Gen.G</h3><p>From South Korea. Almost 8 million people watched the final live!</p></div></li><li><span class="ch rd"><img src="img/p/runner.webp" alt="" loading="lazy"></span><div><small>Tekken 8, fighting game</small><strong>5–2</strong><h3>Ulsan</h3><p>From South Korea. He beat LowHigh. He also won in 2024, so he is champion two times in a row.</p></div></li><li><span class="ch mg"><img src="img/magnus.jpg" class="ph0" alt=""></span><div><small>Chess, thinking game</small><strong>$250,000</strong><h3>Magnus Carlsen</h3><p>The best chess player in the world beat Alireza Firouzja from Team Falcons.</p></div></li></ul>
 </section>
 
 <section id="champions">
@@ -344,17 +323,17 @@ footer div{grid-template-columns:minmax(0,1fr)}
 </ul>
 </section>
 
-<section id="falcons">
-<figure><img src="img/falcons.jpg" alt="Team Falcons members receive the golden Esports World Cup trophy on stage"><figcaption>Team Falcons, the champions</figcaption></figure>
+<section id="falcons" class="photo">
+<img class="bgp" src="img/falcons.jpg" alt="Team Falcons members receive the golden Esports World Cup trophy on stage" style="object-position:70% 35%">
 <div>
 <h2>Who won in 2025?</h2>
 <p class="win">Team Falcons, a Saudi team.</p>
 <p>They won the Club Championship and <b>$7 million!</b> They also won in 2024, so they were champions <b>two times in a row</b>. Cristiano Ronaldo brought the cup to the final.</p>
 </div>
-<div class="how">
+</section>
+<section id="how">
 <h3>How does the Club Championship work?</h3>
 <ol><li>Big clubs send players to many different games.</li><li>Every time a club wins or does well, it gets points.</li><li>The club with the most points at the end is the big champion.</li></ol>
-</div>
 </section>
 
 <section id="video">
@@ -369,72 +348,54 @@ footer div{grid-template-columns:minmax(0,1fr)}
 
 <section id="tickets">
 <h2>How much is a ticket?</h2>
-<p class="lead">These were the 2025 prices. The 2027 tickets are not on sale yet.</p>
-<ul class="tk">
-<li><h3>Regular Pass</h3><p>105+ <small>SAR</small></p>Watch one game.</li>
-<li><h3>Premium Pass</h3><p>160+ <small>SAR</small></p>One game, a fast line and a gift bag.</li>
-<li><h3>Weekly Pass</h3><p>999 <small>SAR</small></p>Watch all the games for one week.</li>
-</ul>
-<p class="note">Buy your ticket early. It is cheaper!</p>
+<p class="lead">These were the 2025 prices. The 2027 tickets are not on sale yet. Buy your ticket early, because it is cheaper!</p>
+<ul class="tk"><li><h3>Regular Pass</h3><p><b>105+</b> SAR</p><span>Watch one game.</span></li><li><h3>Premium Pass</h3><p><b>160+</b> SAR</p><span>One game, a fast line and a gift bag.</span></li><li><h3>Weekly Pass</h3><p><b>999</b> SAR</p><span>Watch all the games for one week.</span></li></ul>
 </section>
 
 <section id="schedule">
 <h2>When can you go?</h2>
 <p class="lead">The next event is in July and August 2027. This was the plan in 2025, so you can see what it is like.</p>
-<ul class="time">
-<li><b>Monday, July 7</b>The festival opens.</li>
-<li><b>Thursday, July 10</b>Big opening show. Post Malone sings live!</li>
-<li><b>Every week</b>New games and new teams.</li>
-<li><b>August 23 – 24</b>The final weekend. The champion gets the cup.</li>
-</ul>
-<div class="rules">
-<div><h3>You can…</h3><ul><li>watch the games live</li><li>play games at the festival</li><li>eat at the food stands</li><li>park your car (2,000 places)</li></ul></div>
-<div><h3>You have to…</h3><ul><li>buy a ticket</li><li>show your ticket at the door</li></ul></div>
-<div><h3>You don’t have to…</h3><ul><li>play games. You can just watch!</li></ul></div>
-</div>
+<ol class="tl"><li><small>Monday</small><b>July 7</b><span>The festival opens.</span></li><li><small>Thursday</small><b>July 10</b><span>Big opening show. Post Malone sings live!</span></li><li><small>July and August</small><b>Every week</b><span>New games and new teams.</span></li><li><small>The final weekend</small><b>August 23 – 24</b><span>The champion gets the cup.</span></li></ol>
+<div class="ru"><div class="a"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5.5 5.5L20 7"/></svg><h3>You can…</h3><ul><li>watch the games live</li><li>play games at the festival</li><li>eat at the food stands</li><li>park your car (2,000 places)</li></ul></div><div class="b"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10M12 19.5v.1"/></svg><h3>You have to…</h3><ul><li>buy a ticket</li><li>show your ticket at the door</li></ul></div><div class="c"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg><h3>You don’t have to…</h3><ul><li>play games. You can just watch!</li></ul></div></div>
 </section>
 
 <section id="tips">
-<div><h2>Why go? Our tips</h2>
-<p class="lead">It is the biggest esports event, and it is here in Riyadh! You can watch the best players live, and there is something for everyone.</p></div>
-<ul>
-<li>Go with your friends or family. It is more fun!</li>
-<li>It is very hot in July. Wear light clothes and drink a lot of water.</li>
-<li>Go in the evening. It is not so hot.</li>
-<li>Buy your ticket early online. It is cheaper!</li>
-</ul>
+<h2>Why go? Our tips</h2>
+<p class="lead">It is the biggest esports event, and it is here in Riyadh! You can watch the best players live, and there is something for everyone.</p>
+<ul class="tips"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 11a3.5 3.5 0 100-7 3.5 3.5 0 000 7zM2 20c0-4 3-6 6.500-6s6.500 2 6.500 6M16 4.500a3.500 3.500 0 010 6.200M18 14.500c2.500.7 4 2.600 4 5.500"/></svg><b>Go with your friends or family. It is more fun!</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.500 2.500h5M10 2.500v3.500L8 9v10.500a2 2 0 002 2h4a2 2 0 002-2V9l-2-3V2.500M8 13h8"/></svg><b>It is very hot in July. Wear light clothes and drink a lot of water.</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 019.500 4 8.500 8.500 0 1020 14.500z"/></svg><b>Go in the evening. It is not so hot.</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v3.500a1.700 1.700 0 000 3.400V17H3v-3.100a1.700 1.700 0 000-3.400zM14.500 7v10"/></svg><b>Buy your ticket early online. It is cheaper!</b></li></ul>
 </section>
 
 <footer>
 <h2>See you in Riyadh!</h2>
-<div>
+<div class="cheer"><img src="img/p/c1.webp" alt="" loading="lazy"><img src="img/p/c2.webp" alt="" loading="lazy"><img src="img/p/c3.webp" alt="" loading="lazy"><img src="img/p/c4.webp" alt="" loading="lazy"></div>
+<div class="ft">
 <p>Project Plan 1: World of Entertainment<br>This is a student project. It is not the official website. Official website: <a href="https://esportsworldcup.com/en" target="_blank" rel="noopener">esportsworldcup.com</a></p>
-<p>Photos: Riyadh, football game, big screen and players at home from Unsplash. <a href="https://commons.wikimedia.org/wiki/File:Magnus_Carlsen_in_2025.jpg" target="_blank" rel="noopener">Magnus Carlsen</a> by Miroslav.vajdic, CC BY 4.0. Team Falcons and video pictures: Esports World Cup. We made the 3D trophy for this project.</p>
+<p>Photos: Riyadh, big screen and player from Unsplash. <a href="https://commons.wikimedia.org/wiki/File:Magnus_Carlsen_in_2025.jpg" target="_blank" rel="noopener">Magnus Carlsen</a> by Miroslav.vajdic, CC BY 4.0. Team Falcons and video pictures: Esports World Cup. We made the 3D trophy and characters for this project.</p>
 <p><a href="#top">Back to top</a></p>
 </div>
 </footer>
 
 <dialog id="deck" aria-label="Our presentation">
-<div class="top"><button type="button" id="d-x" aria-label="Close the slides"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><span id="d-n" aria-live="polite"></span><button type="button" id="d-full" aria-label="Full screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button><button type="button" id="d-say" aria-pressed="false">What to say</button></div>
 <div class="sl" id="d-sl" tabindex="0">
-<section class="dk cov flat" aria-label="Slide 1" data-st="1" data-say="Hello everyone. Our project is about the Esports World Cup in Riyadh."><div class="tx"><div><img class="full" src="img/riyadh.jpg" alt=""><img class="cupp" src="img/cup.webp" alt="The golden trophy"><h2>Esports<br>World Cup</h2><p class="big">Welcome to Riyadh!</p><p>July 7 – August 24, 2025</p></div></div></section>
-<section class="wh" aria-label="Slide 2" data-st="1" data-say="Our presentation has five parts. I will start with the introduction."><img class="pic" src="img/gamer.jpg" alt="A player with a headset in front of a bright screen" style="object-position:60% 50%"><div class="tx"><div><h2>Do you like video games?</h2><p class="big">Then this event is for you!</p><ol class="parts"><li><button type="button" data-to="2"><b>What and where?</b><span>Student 1</span></button></li><li><button type="button" data-to="3"><b>When and what games?</b><span>Student 2</span></button></li><li><button type="button" data-to="8"><b>Ticket prices</b><span>Student 3</span></button></li><li><button type="button" data-to="9"><b>Schedule and rules</b><span>Student 4</span></button></li><li><button type="button" data-to="11"><b>Why go?</b><span>Student 5</span></button></li></ol></div></div></section>
-<section class="wh" aria-label="Slide 3" data-st="1" data-say="The Esports World Cup is in Boulevard City, Riyadh. It is seven weeks long. Now Student 2 will talk about the dates and the games."><img class="pic" src="img/stage.jpg" alt="Players at their computers on stage at the Esports World Cup" style="object-position:30% 40%"><div class="tx"><div><h2>What is the Esports World Cup?</h2><p class="big">It is the biggest video game event in the world. The best players play on a big stage, and thousands of fans watch them live.</p><p>It is not only games: there is music, food, shops and fun for families too.</p><dl class="kv"><div><dt>Where</dt><dd>Boulevard City, Riyadh</dd></div><div><dt>When</dt><dd>July 7 – Aug 24, 2025</dd></div><div><dt>How long</dt><dd>7 weeks</dd></div></dl></div></div></section>
-<section class="gd flat" aria-label="Slide 4" data-st="2" data-say="The event is very big. There are 24 games, more than 2,000 players, 3 million visitors and more than 70 million dollars in prize money."><div class="tx"><div><h2>It is very, very big!</h2><dl class="huge"><div><dt>games</dt><dd>24</dd></div><div><dt>players from many countries</dt><dd>2,000+</dd></div><div><dt>visitors</dt><dd>3 million</dd></div><div><dt>prize money</dt><dd>$70 million+</dd></div></dl></div></div></section>
-<section class="wh" aria-label="Slide 5" data-st="2" data-say="You can watch many games, for example EA Sports FC, PUBG Mobile, Valorant, League of Legends, Tekken 8 and chess."><img class="pic" src="img/football.jpg" alt="Two people play a football game on the TV" style="object-position:50% 60%"><div class="tx"><div><h2>What games can you watch?</h2><ul class="gm"><li><b>EA Sports FC</b><span>Football game</span></li><li><b>PUBG Mobile</b><span>Phone game</span></li><li><b>Valorant</b><span>Team shooting game</span></li><li><b>League of Legends</b><span>Team game</span></li><li><b>Tekken 8</b><span>Fighting game</span></li><li><b>Chess</b><span>Thinking game</span></li></ul><p class="quo">“I love watching football games. Many young people enjoy playing PUBG on their phones.”</p></div></div></section>
-<section class="gn" aria-label="Slide 6" data-st="2" data-say="In EA Sports FC, ManuBachoore won 5 to 3. In PUBG Mobile, a team from Myanmar won. In Valorant, Team Heretics lost the first two maps, but they came back and won 3 to 2!"><img class="pic" src="img/trophies.jpg" alt="Esports World Cup trophies in front of a sign" style="object-position:70% 50%"><div class="tx"><div><h2>Who won each game?</h2><ul class="rw"><li><span><small>EA Sports FC 25</small><b>ManuBachoore</b></span><em>Final: 5–3</em><p>He played for Team Liquid. He beat Brice from Team Vitality. Now he is world champion two times!</p></li><li><span><small>PUBG Mobile</small><b>Yangon Galacticos</b></span><em>First title for Myanmar</em><p>A team from Myanmar. They were almost out of the tournament, but they came back and won!</p></li><li><span><small>Valorant</small><b>Team Heretics</b></span><em>Final: 3–2</em><p>They lost the first two maps against Fnatic. Then they won three maps in a row!</p></li></ul></div></div></section>
-<section class="gn" aria-label="Slide 7" data-st="2" data-say="In League of Legends, Gen.G won. In Tekken 8, Ulsan won again. And in chess, Magnus Carlsen won. Now let’s watch a short video!"><img class="pic" src="img/magnus.jpg" alt="Magnus Carlsen sitting behind a chess board" style="object-position:50% 22%"><div class="tx"><div><h2>More winners</h2><ul class="rw"><li><span><small>League of Legends</small><b>Gen.G</b></span><em>Winner: $600,000</em><p>A team from South Korea. They won $600,000, and almost 8 million people watched them live!</p></li><li><span><small>Tekken 8</small><b>Ulsan</b></span><em>Final: 5–2</em><p>A player from South Korea. He beat LowHigh. He also won in 2024, so he is champion two times in a row!</p></li><li><span><small>Chess</small><b>Magnus Carlsen</b></span><em>Prize: $250,000</em><p>The best chess player in the world. He beat Alireza Firouzja from Team Falcons.</p></li></ul></div></div></section>
-<section class="dk" aria-label="Slide 8" data-st="2" data-say="Now let’s watch a short video. It explains the Club Championship: the clubs play in many games, they win points, and the club with the most points is the big champion. After the video: Now Student 3 is going to tell you about the ticket prices."><img class="pic" src="img/v1.jpg" alt="A player lifts the golden trophy" style="object-position:22% 50%"><div class="tx"><div><h2>Let’s watch a video!</h2><p class="big">How does the Club Championship work?</p><p>A short video from the Esports World Cup (about 1 minute).</p><p><a class="btn" href="https://youtu.be/G0gvtcqA6rQ" target="_blank" rel="noopener">Watch on YouTube</a></p></div></div></section>
-<section class="dk flat" aria-label="Slide 9" data-st="3" data-say="There are three tickets. The regular pass is from 105 riyals. The premium pass is from 160 riyals. The weekly pass is 999 riyals."><div class="tx"><div><h2>How much is a ticket?</h2><ul class="tks"><li><h3>Regular Pass</h3><b>105+ <small>SAR</small></b><p>Watch one game.</p></li><li><h3>Premium Pass</h3><b>160+ <small>SAR</small></b><p>One game, a fast line and a gift bag.</p></li><li><h3>Weekly Pass</h3><b>999 <small>SAR</small></b><p>Watch all the games for one week.</p></li></ul><p class="big">Buy your ticket early. It is cheaper!</p></div></div></section>
-<section class="wh" aria-label="Slide 10" data-st="4" data-say="The festival opens on Monday, July 7. The big opening show is on Thursday, July 10. The final weekend is August 23 and 24."><img class="pic" src="img/riyadh.jpg" alt="Riyadh at night" style="object-position:50% 45%"><div class="tx"><div><h2>When can you go?</h2><ul class="rw dt"><li><b>Monday, July 7</b><p>The festival opens.</p></li><li><b>Thursday, July 10</b><p>Big opening show. Post Malone sings live!</p></li><li><b>Every week</b><p>New games and new teams.</p></li><li><b>August 23 – 24</b><p>The final weekend. The champion gets the cup.</p></li></ul><p class="quo">It is very hot in July. We like going in the evening.</p></div></div></section>
-<section class="gd flat" aria-label="Slide 11" data-st="4" data-say="You can watch the games and play games. You have to buy a ticket. You don’t have to play games. You can just watch! Now Student 5 will tell you why you have to go."><div class="tx"><div><h2>What are the rules?</h2><div class="ru"><div><h3>You can…</h3><ul><li>watch the games live.</li><li>play games at the festival.</li><li>eat at the food stands.</li><li>park your car (2,000 places).</li></ul></div><div><h3>You have to…</h3><ul><li>buy a ticket.</li><li>show your ticket at the door.</li></ul></div><div><h3>You don’t have to…</h3><ul><li>play games. You can just watch!</li></ul></div></div></div></div></section>
-<section class="gn" aria-label="Slide 12" data-st="5" data-say="Why do you have to go? It is the biggest esports event, there is something for everyone, and you can cheer for Team Falcons."><img class="pic" src="img/winners.jpg" alt="A team celebrates with its trophy at the Esports World Cup" style="object-position:50% 20%"><div class="tx"><div><h2>Why do you have to go?</h2><ul class="why"><li>It is the biggest esports event, and it is in Riyadh! You can watch the best players live.</li><li>There is something for everyone: games, music, food and shows.</li><li>You can cheer for Team Falcons, our champions!</li></ul></div></div></section>
-<section class="dk" aria-label="Slide 13" data-st="5" data-say="The champion is Team Falcons, a Saudi team. They won 7 million dollars. We are very proud of them! You can cheer for them at the next Esports World Cup!"><img class="pic" src="img/falcons.jpg" alt="Team Falcons members receive the golden trophy on stage" style="object-position:62% 40%"><div class="tx"><div><p>Who is the champion?</p><h2>Team Falcons</h2><p class="big">A Saudi team. Two times champions! They won $7 million!</p><p>Cristiano Ronaldo brought the cup to the final.</p><p class="big">We are very proud of them!</p></div></div></section>
-<section class="dk ph flat" aria-label="Slide 14" data-st="5" data-say="Here are some photos from the event. This is Team Falcons with the big cup. And these are the trophies. They are very beautiful!"><div class="tx"><div><h2>Photos from the event</h2><div class="phs"><img src="img/falcons.jpg" alt="Team Falcons with the golden trophy" style="object-position:62% 40%"><img src="img/trophies.jpg" alt="Esports World Cup trophies in front of a sign" style="object-position:75% 50%"><img src="img/poster.jpg" alt="Esports World Cup poster with the golden trophy" style="object-position:82% 50%"></div></div></div></section>
-<section class="wh" aria-label="Slide 15" data-st="5" data-say="Here are our tips. Go with friends, wear light clothes, go in the evening and buy your ticket early."><img class="pic" src="img/arena.jpg" alt="People watch a video game on a big screen" style="object-position:58% 50%"><div class="tx"><div><h2>Our tips for you</h2><ul class="why"><li>Go with friends or family. It is more fun!</li><li>Wear light clothes and drink a lot of water.</li><li>Go in the evening. It is not so hot.</li><li>Buy your ticket early online.</li></ul><p class="quo">Would you like to see the best players in the world? Come to the Esports World Cup!</p></div></div></section>
-<section class="gd end flat" aria-label="Slide 16" data-st="5" data-say="Thank you for listening. Do you have any questions?"><div class="tx"><div><h2>Thank you!</h2><p class="big">The next Esports World Cup in Riyadh is in 2027. Don’t miss it!</p><p class="big">Do you have any questions?</p></div></div></section>
+<section class="cov bg" aria-label="Slide 1" data-say="Hello everyone. Our project is about the Esports World Cup in Riyadh."><img class="bgp" src="img/riyadh.jpg" alt="" style="object-position:50% 45%"><div class="tx"><div><h2>Esports<br>World Cup</h2><p class="big">Welcome to Riyadh!</p><p>July 7 – August 24, 2025</p><img class="cupp" src="img/cup.webp" alt="The golden trophy"></div></div></section>
+<section class="" aria-label="Slide 2" data-say="Our presentation has five parts. I will start with the introduction."><div class="tx"><div><h2>Do you like video games?</h2><p class="big">Then this event is for you!</p><ul class="five"><li><button type="button" data-to="2"><span class="ch or"><img src="img/p/s1.webp" alt="" loading="lazy"></span><span class="lb"><b>What and where?</b><small>Student 1</small></span></button></li><li><button type="button" data-to="3"><span class="ch gr"><img src="img/p/s2.webp" alt="" loading="lazy"></span><span class="lb"><b>When and what games?</b><small>Student 2</small></span></button></li><li><button type="button" data-to="8"><span class="ch bl"><img src="img/p/s3.webp" alt="" loading="lazy"></span><span class="lb"><b>Ticket prices</b><small>Student 3</small></span></button></li><li><button type="button" data-to="9"><span class="ch pk"><img src="img/p/s4.webp" alt="" loading="lazy"></span><span class="lb"><b>Schedule and rules</b><small>Student 4</small></span></button></li><li><button type="button" data-to="11"><span class="ch em"><img src="img/p/s5.webp" alt="" loading="lazy"></span><span class="lb"><b>Why go?</b><small>Student 5</small></span></button></li></ul></div></div></section>
+<section class="side bg" aria-label="Slide 3" data-say="The Esports World Cup is in Boulevard City, Riyadh. It is seven weeks long. Now Student 2 will talk about the dates and the games."><img class="bgp" src="img/stage.jpg" alt="Players at their computers on stage" style="object-position:30% 40%"><div class="tx"><div><h2>What is the Esports World Cup?</h2><p class="big">It is the biggest video game event in the world. The best players play on a big stage, and thousands of fans watch them live.</p><p>It is not only games: there is music, food, shops and fun for families too.</p><dl class="facts"><div><dt>Where</dt><dd>Boulevard City, Riyadh</dd></div><div><dt>When</dt><dd>July 7 – Aug 24, 2025</dd></div><div><dt>How long</dt><dd>7 weeks</dd></div></dl></div></div></section>
+<section class="gd" aria-label="Slide 4" data-say="The event is very big. There are 24 games, more than 2,000 players, 3 million visitors and more than 70 million dollars in prize money."><div class="tx"><div><h2>It is very, very big!</h2><dl class="huge"><div><dt>games</dt><dd>24</dd></div><div><dt>players from many countries</dt><dd>2,000+</dd></div><div><dt>visitors</dt><dd>3 million</dd></div><div><dt>prize money</dt><dd>$70 million+</dd></div></dl></div></div></section>
+<section class="" aria-label="Slide 5" data-say="You can watch many games, for example EA Sports FC, PUBG Mobile, Valorant, League of Legends, Tekken 8 and chess."><div class="tx"><div><h2>What games can you watch?</h2><ul class="six"><li><span class="ch pk"><img src="img/p/c3.webp" alt="" loading="lazy"></span><span class="lb"><b>EA Sports FC</b><small>Football game</small></span></li><li><span class="ch bl"><img src="img/p/gunner.webp" alt="" loading="lazy"></span><span class="lb"><b>PUBG Mobile</b><small>Phone game</small></span></li><li><span class="ch or"><img src="img/p/nova.webp" alt="" loading="lazy"></span><span class="lb"><b>Valorant</b><small>Team shooting game</small></span></li><li><span class="ch nv"><img src="img/p/tank.webp" alt="" loading="lazy"></span><span class="lb"><b>League of Legends</b><small>Team game</small></span></li><li><span class="ch rd"><img src="img/p/runner.webp" alt="" loading="lazy"></span><span class="lb"><b>Tekken 8</b><small>Fighting game</small></span></li><li><span class="ch mg"><img src="img/p/king.webp" alt="" loading="lazy"></span><span class="lb"><b>Chess</b><small>Thinking game</small></span></li></ul><p class="quo">“I love watching football games. Many young people enjoy playing PUBG on their phones.”</p></div></div></section>
+<section class="gn" aria-label="Slide 6" data-say="In EA Sports FC, ManuBachoore won 5 to 3. In PUBG Mobile, a team from Myanmar won. In Valorant, Team Heretics lost the first two maps, but they came back and won 3 to 2!"><div class="tx"><div><h2>Who won each game?</h2><ul class="w3"><li><span class="ch pk"><img src="img/p/c3.webp" alt="" loading="lazy"></span><div><small>EA Sports FC 25</small><strong>5–3</strong><h3>ManuBachoore</h3><p>He played for Team Liquid. He beat Brice from Team Vitality. Now he is world champion two times!</p></div></li><li><span class="ch bl"><img src="img/p/gunner.webp" alt="" loading="lazy"></span><div><small>PUBG Mobile</small><strong>First title</strong><h3>Yangon Galacticos</h3><p>A team from Myanmar. They were almost out of the tournament, but they came back and won!</p></div></li><li><span class="ch or"><img src="img/p/nova.webp" alt="" loading="lazy"></span><div><small>Valorant</small><strong>3–2</strong><h3>Team Heretics</h3><p>They lost the first two maps against Fnatic. Then they won three maps in a row!</p></div></li></ul></div></div></section>
+<section class="gn" aria-label="Slide 7" data-say="In League of Legends, Gen.G won. In Tekken 8, Ulsan won again. And in chess, Magnus Carlsen won. Now let’s watch a short video!"><div class="tx"><div><h2>More winners</h2><ul class="w3"><li><span class="ch nv"><img src="img/p/tank.webp" alt="" loading="lazy"></span><div><small>League of Legends</small><strong>$600,000</strong><h3>Gen.G</h3><p>A team from South Korea. They won $600,000, and almost 8 million people watched them live!</p></div></li><li><span class="ch rd"><img src="img/p/runner.webp" alt="" loading="lazy"></span><div><small>Tekken 8</small><strong>5–2</strong><h3>Ulsan</h3><p>A player from South Korea. He beat LowHigh. He also won in 2024, so he is champion two times in a row!</p></div></li><li><span class="ch mg"><img src="img/magnus.jpg" class="ph0" alt=""></span><div><small>Chess</small><strong>$250,000</strong><h3>Magnus Carlsen</h3><p>The best chess player in the world. He beat Alireza Firouzja from Team Falcons.</p></div></li></ul></div></div></section>
+<section class="" aria-label="Slide 8" data-say="Now let’s watch a short video. It explains the Club Championship: the clubs play in many games, they win points, and the club with the most points is the big champion. After the video: Now Student 3 is going to tell you about the ticket prices."><div class="tx"><div><div class="vid"><div><h2>Let’s watch a video!</h2><p class="big">How does the Club Championship work?</p><p>A short video from the Esports World Cup (about 1 minute).</p></div><a href="https://youtu.be/G0gvtcqA6rQ" target="_blank" rel="noopener"><img src="img/v1.jpg" alt="A player lifts the golden trophy"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Watch on YouTube</span></a></div></div></div></section>
+<section class="gn" aria-label="Slide 9" data-say="There are three tickets. The regular pass is from 105 riyals. The premium pass is from 160 riyals. The weekly pass is 999 riyals."><div class="tx"><div><h2>How much is a ticket?</h2><ul class="tk"><li><h3>Regular Pass</h3><p><b>105+</b> SAR</p><span>Watch one game.</span></li><li><h3>Premium Pass</h3><p><b>160+</b> SAR</p><span>One game, a fast line and a gift bag.</span></li><li><h3>Weekly Pass</h3><p><b>999</b> SAR</p><span>Watch all the games for one week.</span></li></ul><p class="big">Buy your ticket early. It is cheaper!</p></div></div></section>
+<section class=" bg" aria-label="Slide 10" data-say="The festival opens on Monday, July 7. The big opening show is on Thursday, July 10. The final weekend is August 23 and 24."><img class="bgp" src="img/riyadh.jpg" alt="Riyadh at night" style="object-position:50% 45%"><div class="tx"><div><h2>When can you go?</h2><ol class="tl"><li><small>Monday</small><b>July 7</b><span>The festival opens.</span></li><li><small>Thursday</small><b>July 10</b><span>Big opening show. Post Malone sings live!</span></li><li><small>July and August</small><b>Every week</b><span>New games and new teams.</span></li><li><small>The final weekend</small><b>August 23 – 24</b><span>The champion gets the cup.</span></li></ol><p class="big">It is very hot in July. We like going in the evening.</p></div></div></section>
+<section class="" aria-label="Slide 11" data-say="You can watch the games and play games. You have to buy a ticket. You don’t have to play games. You can just watch! Now Student 5 will tell you why you have to go."><div class="tx"><div><h2>What are the rules?</h2><div class="ru"><div class="a"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5.5 5.5L20 7"/></svg><h3>You can…</h3><ul><li>watch the games live.</li><li>play games at the festival.</li><li>eat at the food stands.</li><li>park your car (2,000 places).</li></ul></div><div class="b"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10M12 19.5v.1"/></svg><h3>You have to…</h3><ul><li>buy a ticket.</li><li>show your ticket at the door.</li></ul></div><div class="c"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg><h3>You don’t have to…</h3><ul><li>play games. You can just watch!</li></ul></div></div></div></div></section>
+<section class="side bg" aria-label="Slide 12" data-say="Why do you have to go? It is the biggest esports event, there is something for everyone, and you can cheer for Team Falcons."><img class="bgp" src="img/winners.jpg" alt="A team celebrates with its trophy" style="object-position:60% 25%"><div class="tx"><div><h2>Why do you have to go?</h2><ul class="why"><li>It is the biggest esports event, and it is in Riyadh! You can watch the best players live.</li><li>There is something for everyone: games, music, food and shows.</li><li>You can cheer for Team Falcons, our champions!</li></ul></div></div></section>
+<section class="side bg" aria-label="Slide 13" data-say="The champion is Team Falcons, a Saudi team. They won 7 million dollars. We are very proud of them! You can cheer for them at the next Esports World Cup!"><img class="bgp" src="img/falcons.jpg" alt="Team Falcons receive the golden trophy on stage" style="object-position:70% 40%"><div class="tx"><div><p class="big">Who is the champion?</p><h2 class="xl">Team Falcons</h2><p class="big">A Saudi team. Two times champions! They won $7 million!</p><p>Cristiano Ronaldo brought the cup to the final.</p><p class="big">We are very proud of them!</p></div></div></section>
+<section class="" aria-label="Slide 14" data-say="Here are some photos from the event. This is Team Falcons with the big cup. And these are the trophies. They are very beautiful!"><div class="tx"><div><h2>Photos from the event</h2><div class="phs"><img src="img/falcons.jpg" alt="Team Falcons with the golden trophy" style="object-position:62% 40%"><img src="img/trophies.jpg" alt="Esports World Cup trophies in front of a sign" style="object-position:75% 50%"><img src="img/poster.jpg" alt="Esports World Cup poster with the golden trophy" style="object-position:82% 50%"></div></div></div></section>
+<section class=" bg" aria-label="Slide 15" data-say="Here are our tips. Go with friends, wear light clothes, go in the evening and buy your ticket early."><img class="bgp" src="img/arena.jpg" alt="People watch a video game on a big screen" style="object-position:58% 50%"><div class="tx"><div><h2>Our tips for you</h2><ul class="tips"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 11a3.5 3.5 0 100-7 3.5 3.5 0 000 7zM2 20c0-4 3-6 6.500-6s6.500 2 6.500 6M16 4.500a3.500 3.500 0 010 6.200M18 14.500c2.500.7 4 2.600 4 5.500"/></svg><b>Go with friends or family. It is more fun!</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.500 2.500h5M10 2.500v3.500L8 9v10.500a2 2 0 002 2h4a2 2 0 002-2V9l-2-3V2.500M8 13h8"/></svg><b>Wear light clothes and drink a lot of water.</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 019.500 4 8.500 8.500 0 1020 14.500z"/></svg><b>Go in the evening. It is not so hot.</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v3.500a1.700 1.700 0 000 3.400V17H3v-3.100a1.700 1.700 0 000-3.400zM14.500 7v10"/></svg><b>Buy your ticket early online.</b></li></ul><p class="big">Would you like to see the best players in the world? Come to the Esports World Cup!</p></div></div></section>
+<section class="gd end" aria-label="Slide 16" data-say="Thank you for listening. Do you have any questions?"><div class="tx"><div><h2>Thank you!</h2><p class="big">The next Esports World Cup in Riyadh is in 2027. Don’t miss it!</p><p class="big">Do you have any questions?</p><div class="cheer"><img src="img/p/c1.webp" alt="" loading="lazy"><img src="img/p/c2.webp" alt="" loading="lazy"><img src="img/p/c3.webp" alt="" loading="lazy"><img src="img/p/c4.webp" alt="" loading="lazy"></div></div></div></section>
 </div>
 <p id="d-note" hidden></p>
+<div class="top"><button type="button" id="d-x" aria-label="Close the slides"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><span id="d-n" aria-live="polite"></span><button type="button" id="d-full" aria-label="Full screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button><button type="button" id="d-say" aria-pressed="false">What to say</button></div>
 <div class="bot"><button type="button" id="d-prev" aria-label="Back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><div id="d-p" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><button type="button" id="d-next">Next</button></div>
 </dialog>
 
@@ -448,7 +409,7 @@ const news=[
 document.getElementById('newslist').innerHTML=news.map(([h,t,u])=>`<a href="https://esportsworldcup.com/en/news/${u}" target="_blank" rel="noopener"><h3>${h}</h3><p>${t}</p><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 14L14 4M6 4h8v8"/></svg></a>`).join('');
 
 /* underline the section you are reading */
-const box=document.getElementById('links'),links=[...box.children].filter(a=>a.hash!=='#slides');
+const box=document.getElementById('links'),links=[...box.children];
 let now=null;
 function mark(){
   let k=null;
@@ -458,14 +419,6 @@ function mark(){
   if(k){k.setAttribute('aria-current','true');box.scrollTo({left:k.offsetLeft-box.offsetLeft-60})}
 }
 addEventListener('scroll',mark,{passive:true});mark();
-
-/* pick a kind of game */
-const kinds=[...document.querySelectorAll('.kinds button')],bill=document.querySelector('.bill');
-for(const b of kinds)b.addEventListener('click',()=>{
-  for(const o of kinds)o.setAttribute('aria-pressed',o===b);
-  bill.classList.toggle('pick',!!b.dataset.k);
-  for(const li of bill.children)li.classList.toggle('on',!!b.dataset.k&&li.dataset.k===b.dataset.k);
-});
 
 /* the points grow the first time you see them */
 const bars=document.querySelector('.bars');
@@ -480,7 +433,7 @@ let at=0;
 function show(){D('n').textContent=`${at+1} of ${all.length}`;const c=all[at].classList;deck.className=['wh','gd','gn'].find(k=>c.contains(k))||'';[...D('p').children].forEach((e,i)=>e.classList.toggle('ok',i<=at));D('note').textContent=all[at].dataset.say;D('prev').disabled=!at;D('next').disabled=at===all.length-1}
 function to(i,quick){at=Math.max(0,Math.min(all.length-1,i));show();all[at].scrollTop=0;sl.scrollTo({left:at*sl.clientWidth,behavior:quick||matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'})}
 /* every slide gets the biggest letters that still fit on this screen */
-function fit(){for(const s of all){const t=s.querySelector('.tx');let f=1.25;do s.style.setProperty('--f',f);while((t.scrollHeight>t.clientHeight+1||t.scrollWidth>t.clientWidth+1||[...t.firstChild.querySelectorAll('dl,ul,ol,li button')].some(e=>e.scrollWidth>e.clientWidth+1))&&(f-=.04)>.8)}}
+function fit(){for(const s of all){const t=s.querySelector('.tx');let f=1.25;do s.style.setProperty('--f',f);while((t.scrollHeight>t.clientHeight+1||t.scrollWidth>t.clientWidth+1||[...t.firstChild.querySelectorAll('dl,ul,ol,li button,li>div,.huge div,h2')].some(e=>e.scrollWidth>e.clientWidth+1))&&(f-=.04)>.8)}}
 document.fonts?.addEventListener('loadingdone',()=>deck.open&&fit());
 let still;
 sl.addEventListener('scroll',()=>{clearTimeout(still);still=setTimeout(()=>{const i=Math.round(sl.scrollLeft/sl.clientWidth);if(i!==at){at=i;show()}},90)},{passive:true});
@@ -488,7 +441,7 @@ new ResizeObserver(()=>{if(deck.open){fit();to(at,1)}}).observe(sl);
 D('prev').onclick=()=>to(at-1);D('next').onclick=()=>to(at+1);D('x').onclick=()=>deck.close();
 D('say').onclick=e=>{const on=D('note').hidden;D('note').hidden=!on;e.currentTarget.setAttribute('aria-pressed',on)};
 D('full').hidden=!document.fullscreenEnabled;D('full').onclick=()=>(document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()).catch(()=>{});
-sl.addEventListener('click',e=>{const b=e.target.closest('[data-to]');if(b)to(+b.dataset.to)});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-to]');if(!b)return;if(deck.open)to(+b.dataset.to);else{at=+b.dataset.to;location.hash='slides'}});
 deck.addEventListener('keydown',e=>{const k={ArrowRight:at+1,PageDown:at+1,ArrowLeft:at-1,PageUp:at-1,Home:0,End:all.length-1}[e.key];if(k!==undefined){e.preventDefault();to(k)}});
 deck.addEventListener('close',()=>{document.documentElement.style.overflow='';if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});if(location.hash==='#slides')try{history.replaceState(null,'','#top')}catch{location.hash='top'}});
 function route(){if(location.hash==='#slides'){if(!deck.open){deck.showModal();document.documentElement.style.overflow='hidden';sl.focus();to(at,1)}}else if(deck.open)deck.close()}
